@@ -1,0 +1,710 @@
+id,program,project,ward,ward_name,category,2026,2027,2028,2029,2030,2031,2032,2033,2034,2035
+1,Accountability Offices,Lobbyist Registry System SOGR,CW,City Wide,State of Good Repair,74,0,0,0,0,400,600,0,0,0
+2,Accountability Offices,Ombudsman Case Management System SOGR,CW,City Wide,State of Good Repair,0,0,0,0,0,0,400,400,0,0
+3,Children's Services,158 Borough Drive Child Care Centre,21,Scarborough Centre,Growth Related,50,500,1500,2500,3450,0,0,0,0,0
+4,Children's Services,3393 Keele Street Child Care Centre,6,York Centre,Growth Related,0,1000,2000,3000,910,0,0,0,0,0
+5,Children's Services,Alexandra Park Child Care Centre,10,Spadina-Fort York,Growth Related,441,550,0,0,0,0,0,0,0,0
+6,Children's Services,Anishnawbe Miziwe Biik Child Care Centre,13,Toronto Centre,Growth Related,0,561,0,0,0,0,0,0,0,0
+7,Children's Services,Bridletown Community Centre (Child Care Centre 6),22,Scarborough-Agincourt,Growth Related,50,450,1650,1750,0,0,0,0,0,0
+8,Children's Services,Canoe Landing (Block 31) Child Care Centre,10,Spadina-Fort York,Service Improvement and Enhancement,0,100,0,0,0,0,0,0,0,0
+9,Children's Services,David and Mary Thomson (Child Care Centre 7),21,Scarborough Centre,Growth Related,40,1050,2000,3400,3350,1650,0,0,0,0
+10,Children's Services,EarlyON 150 Queens Wharf Road,10,Spadina-Fort York,Growth Related,0,500,1300,379,0,0,0,0,0,0
+11,Children's Services,Lawrence Heights Child Care Centre,8,Eglinton-Lawrence,Growth Related,150,1000,3000,4000,4790,0,0,0,0,0
+12,Children's Services,Mount Dennis Child Care Centre,5,York South-Weston,Service Improvement and Enhancement,250,500,0,0,0,0,0,0,0,0
+13,Children's Services,North East Scarborough RC Childcare Ctr,25,Scarborough-Rouge Park,Growth Related,0,734,0,0,0,0,0,0,0,0
+14,Children's Services,St. Barnabas Catholic School,23,Scarborough-North,Service Improvement and Enhancement,0,250,0,0,0,0,0,0,0,0
+15,Children's Services,St. Bartholomew Catholic School,23,Scarborough-North,Growth Related,0,1246,0,0,0,0,0,0,0,0
+16,Children's Services,St. Roch Catholic School,7,Humber River-Black Creek,Growth Related,251,200,0,0,0,0,0,0,0,0
+17,Children's Services,Stanley Public School,7,Humber River-Black Creek,Service Improvement and Enhancement,0,300,0,0,0,0,0,0,0,0
+18,Children's Services,TCH Needle Firway,7,Humber River-Black Creek,Growth Related,100,1000,1500,2325,3000,0,0,0,0,0
+19,Children's Services,TELCCS - Playground Retrofit,CW,City Wide,Service Improvement and Enhancement,1000,2212,2000,1450,1150,0,0,0,0,0
+20,Children's Services,TELCCS - State Of Good Repair,CW,City Wide,State of Good Repair,784,1048,1420,1513,1748,1572,1708,1599,1550,1557
+21,Children's Services,Wallace Emerson Child Care Centre,9,Davenport,Growth Related,933,1121,974,0,0,0,0,0,0,0
+22,Children's Services,Western North York Child Care,7,Humber River-Black Creek,Growth Related,1600,0,5128,2798,0,0,0,0,0,0
+23,Children's Services,Willowridge Child Care Centre,1,Etobicoke North,Growth Related,430,949,0,0,0,0,0,0,0,0
+24,Children's Services,Woodbine Casino Child Care Centre,1,Etobicoke North,Growth Related,300,1000,4650,5009,0,0,0,0,0,0
+25,City Clerk's Office,Archives Strategic Plan Implementation SOGR,CW,City Wide,State of Good Repair,0,0,0,0,200,0,80,0,0,0
+26,City Clerk's Office,City Clerk's Office Business Systems,CW,City Wide,Legislated,430,1440,820,0,250,950,475,0,675,525
+27,City Clerk's Office,City Clerk's Office Health & Safety Remediation,CW,City Wide,Health and Safety,0,0,0,0,0,100,270,0,0,0
+28,City Clerk's Office,Council Business Systems,CW,City Wide,Legislated,0,495,425,0,0,0,620,550,0,0
+29,City Clerk's Office,Election Supply Chain Logistics-Tracking Tech,CW,City Wide,Legislated,0,0,0,0,0,0,0,0,125,130
+30,City Clerk's Office,Elections Equipments SOGR,CW,City Wide,Legislated,0,0,0,0,250,0,0,0,0,0
+31,City Clerk's Office,FOI Case Management System Project 2025-2026,CW,City Wide,Legislated,450,550,0,0,0,0,0,0,0,0
+32,City Clerk's Office,FOI Case Management System Project 2030-2031,CW,City Wide,Legislated,0,0,0,0,0,0,0,300,500,0
+33,City Clerk's Office,IP Workflow Management System SOGR,CW,City Wide,State of Good Repair,0,0,0,300,700,0,0,0,0,0
+34,City Clerk's Office,Information Production Equipment SOGR,CW,City Wide,State of Good Repair,0,0,150,1700,75,0,230,400,0,210
+35,City Clerk's Office,Infra. to support Council/Committee Meetings,CW,City Wide,State of Good Repair,0,100,300,0,0,100,300,0,0,75
+36,City Clerk's Office,Liquor License System Replacement,CW,City Wide,Legislated,0,0,0,0,0,0,0,730,0,0
+37,City Clerk's Office,Long Term Preservation Implem. and Continuity,CW,City Wide,Legislated,0,90,195,0,0,0,0,0,0,0
+38,City Clerk's Office,Mail Security and Mail Room Upgrades,CW,City Wide,Health and Safety,0,0,0,0,0,300,0,0,0,0
+39,City Clerk's Office,Notices Management Information System (NMIS) SOGR,CW,City Wide,Legislated,0,0,0,300,0,0,0,0,0,0
+40,City Clerk's Office,Public Appointments Information System,CW,City Wide,Legislated,135,0,0,0,0,0,0,250,250,0
+41,City Clerk's Office,TMMIS SOGR,CW,City Wide,Legislated,0,0,0,0,490,505,520,0,0,0
+42,City Clerk's Office,Toronto Election Management Info System (TEMIS),CW,City Wide,Legislated,1470,750,1250,2050,1650,875,1475,2300,1950,450
+43,City Clerk's Office,Wedding Chambers SOGR,CW,City Wide,State of Good Repair,20,0,0,0,0,0,0,0,100,250
+44,City Planning,DEVELOPMENT STUDIES,CW,City Wide,Growth Related,1646,2700,2700,2700,2700,2700,2700,2700,2700,2700
+45,City Planning,OFFICIAL PLAN,CW,City Wide,Legislated,300,200,200,150,150,150,150,150,150,150
+46,City Planning,PLACES - CIVIC IMPROVEMENTS,CW,City Wide,Growth Related,2400,3000,3000,3000,3000,3000,3000,3000,3000,3000
+47,City Planning,ZONING BY-LAW,CW,City Wide,Legislated,0,0,225,0,0,0,0,225,0,0
+48,Corporate Real Estate Management,Barrier Free/Equity,13,Toronto Centre,Legislated,921,7459,6841,5741,3444,647,593,0,0,0
+49,Corporate Real Estate Management,Barrier Free/Equity,18,Willowdale,Legislated,272,1000,761,0,0,0,0,0,0,0
+50,Corporate Real Estate Management,Barrier Free/Equity,CW,City Wide,Legislated,9031,14652,16000,8220,0,0,0,0,0,0
+51,Corporate Real Estate Management,CREM City-Wide Real Estate,CW,City Wide,Service Improvement and Enhancement,9746,10220,7040,0,0,0,0,0,0,0
+52,Corporate Real Estate Management,Corporate Facilities Refurbishment Program,CW,City Wide,State of Good Repair,0,362,324,337,350,364,379,394,410,426
+53,Corporate Real Estate Management,Emergency,13,Toronto Centre,State of Good Repair,88,700,0,0,0,0,0,0,0,0
+54,Corporate Real Estate Management,Emergency,CW,City Wide,Legislated,3010,4324,2994,3364,2698,3256,3193,3027,3500,5000
+55,Corporate Real Estate Management,Energy Conservation & Demand Management,CW,City Wide,Service Improvement and Enhancement,-500,2250,3644,1000,1000,1000,1000,1000,1000,750
+56,Corporate Real Estate Management,Environmental,21,Scarborough Centre,State of Good Repair,0,1700,0,500,1000,9754,0,0,0,0
+57,Corporate Real Estate Management,Environmental,CW,City Wide,Legislated,2586,2100,5519,1783,1783,1783,1783,1783,1783,1783
+58,Corporate Real Estate Management,Mechanical and Electrical,10,Spadina-Fort York,State of Good Repair,391,1239,4368,6146,7483,3480,0,0,0,0
+59,Corporate Real Estate Management,Mechanical and Electrical,11,University-Rosedale,State of Good Repair,0,131,406,1170,1600,1217,0,0,0,0
+60,Corporate Real Estate Management,Mechanical and Electrical,12,Toronto-St. Pauls,State of Good Repair,415,907,1241,944,0,0,0,0,0,0
+61,Corporate Real Estate Management,Mechanical and Electrical,13,Toronto Centre,State of Good Repair,2893,13517,15852,14484,10753,5762,1050,241,506,530
+62,Corporate Real Estate Management,Mechanical and Electrical,14,Toronto-Danforth,State of Good Repair,18,143,349,847,1082,823,0,0,0,0
+63,Corporate Real Estate Management,Mechanical and Electrical,18,Willowdale,State of Good Repair,1225,2976,3338,129,117,0,0,0,0,0
+64,Corporate Real Estate Management,Mechanical and Electrical,19,Beaches-East York,State of Good Repair,322,831,1138,865,0,0,0,0,0,0
+65,Corporate Real Estate Management,Mechanical and Electrical,20,Scarborough Southwest,State of Good Repair,4,11,16,12,0,0,0,0,0,0
+66,Corporate Real Estate Management,Mechanical and Electrical,24,Scarborough-Guildwood,State of Good Repair,33,0,0,0,0,0,0,0,0,0
+67,Corporate Real Estate Management,Mechanical and Electrical,25,Scarborough-Rouge Park,State of Good Repair,7,23,67,92,70,0,0,0,0,0
+68,Corporate Real Estate Management,Mechanical and Electrical,3,Etobicoke-Lakeshore,State of Good Repair,225,779,228,322,256,18,0,0,0,0
+69,Corporate Real Estate Management,Mechanical and Electrical,4,Parkdale-High Park,State of Good Repair,39,193,401,831,978,744,0,0,0,0
+70,Corporate Real Estate Management,Mechanical and Electrical,5,York South-Weston,State of Good Repair,887,1189,1707,1229,155,0,0,0,0,0
+71,Corporate Real Estate Management,Mechanical and Electrical,6,York Centre,State of Good Repair,801,1820,2553,1860,0,0,0,0,0,0
+72,Corporate Real Estate Management,Mechanical and Electrical,7,Humber River-Black Creek,State of Good Repair,2,7,20,28,21,0,0,0,0,0
+73,Corporate Real Estate Management,Mechanical and Electrical,CW,City Wide,State of Good Repair,9077,22637,25978,20978,18995,15266,11708,7718,14017,14573
+74,Corporate Real Estate Management,Net Zero Carbon Plan Program,13,Toronto Centre,Service Improvement and Enhancement,5720,22160,16486,5582,2298,0,0,0,0,0
+75,Corporate Real Estate Management,Net Zero Carbon Plan Program,18,Willowdale,Service Improvement and Enhancement,45,6569,1500,100,100,100,750,0,0,0
+76,Corporate Real Estate Management,Net Zero Carbon Plan Program,CW,City Wide,Service Improvement and Enhancement,1771,11053,21750,33750,48000,46000,32000,31500,31500,11000
+77,Corporate Real Estate Management,Office Modernization Program,CW,City Wide,Service Improvement and Enhancement,7868,57704,52985,27884,23139,8601,98,0,0,0
+78,Corporate Real Estate Management,Property Acquisitions,11,University-Rosedale,Growth Related,4000,0,0,0,0,0,0,0,0,0
+79,Corporate Real Estate Management,Property Acquisitions,18,Willowdale,Growth Related,0,800,0,0,0,0,0,0,0,0
+80,Corporate Real Estate Management,Property Acquisitions,4,Parkdale-High Park,Growth Related,-193,3193,0,0,0,0,0,0,0,0
+81,Corporate Real Estate Management,Property Acquisitions,CW,City Wide,Growth Related,0,1350,0,0,0,0,0,0,0,0
+82,Corporate Real Estate Management,Re-roofing,10,Spadina-Fort York,State of Good Repair,125,360,493,726,1075,3092,4232,3219,0,0
+83,Corporate Real Estate Management,Re-roofing,14,Toronto-Danforth,State of Good Repair,40,115,157,119,0,0,0,0,6000,0
+84,Corporate Real Estate Management,Re-roofing,15,Don Valley West,State of Good Repair,37,107,146,111,0,0,0,0,0,0
+85,Corporate Real Estate Management,Re-roofing,21,Scarborough Centre,State of Good Repair,0,15,48,139,190,145,0,0,0,0
+86,Corporate Real Estate Management,Re-roofing,24,Scarborough-Guildwood,State of Good Repair,9,26,36,27,0,0,0,0,0,0
+87,Corporate Real Estate Management,Re-roofing,3,Etobicoke-Lakeshore,State of Good Repair,187,485,664,600,293,841,1151,876,0,0
+88,Corporate Real Estate Management,Re-roofing,7,Humber River-Black Creek,State of Good Repair,42,121,166,126,0,0,0,0,0,0
+89,Corporate Real Estate Management,Re-roofing,8,Eglinton-Lawrence,State of Good Repair,51,147,201,153,0,0,0,0,0,0
+90,Corporate Real Estate Management,Re-roofing,CW,City Wide,State of Good Repair,1389,3270,1611,2308,2972,3006,2437,1932,919,3968
+91,Corporate Real Estate Management,Real Estate Services,10,Spadina-Fort York,Service Improvement and Enhancement,368,0,0,0,0,0,0,0,0,0
+92,Corporate Real Estate Management,Real Estate Services,13,Toronto Centre,Service Improvement and Enhancement,436,2950,7533,4800,0,0,0,0,0,0
+93,Corporate Real Estate Management,Real Estate Services,14,Toronto-Danforth,Service Improvement and Enhancement,300,0,0,0,0,0,0,0,0,0
+94,Corporate Real Estate Management,Real Estate Services,3,Etobicoke-Lakeshore,Service Improvement and Enhancement,95620,192881,21453,63683,0,0,0,0,0,0
+95,Corporate Real Estate Management,Real Estate Services,4,Parkdale-High Park,Growth Related,180,7000,7000,3544,0,0,0,0,0,0
+96,Corporate Real Estate Management,Real Estate Services,9,Davenport,Legislated,259,200,200,100,100,100,0,0,0,0
+97,Corporate Real Estate Management,Real Estate Services,CW,City Wide,State of Good Repair,2350,2550,1950,1950,1950,1950,1950,1950,1950,1950
+98,Corporate Real Estate Management,Renovations,10,Spadina-Fort York,State of Good Repair,2000,560,799,4796,5642,6708,0,0,0,0
+99,Corporate Real Estate Management,Renovations,12,Toronto-St. Pauls,State of Good Repair,500,0,0,0,0,0,0,0,0,0
+100,Corporate Real Estate Management,Renovations,13,Toronto Centre,State of Good Repair,7856,6088,4680,3505,2476,1724,1149,0,0,0
+101,Corporate Real Estate Management,Renovations,14,Toronto-Danforth,State of Good Repair,0,57,177,509,696,530,0,0,0,0
+102,Corporate Real Estate Management,Renovations,18,Willowdale,State of Good Repair,1009,885,2665,2390,0,0,0,0,0,0
+103,Corporate Real Estate Management,Renovations,21,Scarborough Centre,State of Good Repair,319,1177,2050,3239,3125,2377,0,0,0,0
+104,Corporate Real Estate Management,Renovations,8,Eglinton-Lawrence,State of Good Repair,0,38,118,341,467,355,0,0,0,0
+105,Corporate Real Estate Management,Renovations,CW,City Wide,State of Good Repair,7556,7308,5895,3867,3437,3083,3083,3083,2900,5773
+106,Corporate Real Estate Management,Security,CW,City Wide,Health and Safety,5380,5976,3884,3750,3817,3637,3709,3782,3858,3937
+107,Corporate Real Estate Management,Sitework,10,Spadina-Fort York,State of Good Repair,2896,9433,12639,18238,7005,5329,0,0,0,0
+108,Corporate Real Estate Management,Sitework,13,Toronto Centre,State of Good Repair,288,17,171,0,0,0,0,5,10,78
+109,Corporate Real Estate Management,Sitework,18,Willowdale,State of Good Repair,62,128,1091,0,0,0,0,0,0,0
+110,Corporate Real Estate Management,Sitework,3,Etobicoke-Lakeshore,State of Good Repair,69,199,273,207,0,0,0,0,0,0
+111,Corporate Real Estate Management,Sitework,CW,City Wide,State of Good Repair,4780,7280,3912,632,452,226,0,0,0,3310
+112,Corporate Real Estate Management,Special Corporate Projects,CW,City Wide,Service Improvement and Enhancement,817,0,0,0,0,0,0,0,0,0
+113,Corporate Real Estate Management,St. Lawrence Market North Property,13,Toronto Centre,Service Improvement and Enhancement,1000,6700,0,0,0,0,0,0,0,0
+114,Corporate Real Estate Management,Structural/Building Envelope,1,Etobicoke North,State of Good Repair,24,70,97,73,0,0,0,0,0,0
+115,Corporate Real Estate Management,Structural/Building Envelope,10,Spadina-Fort York,State of Good Repair,6508,15778,16872,14241,1372,112,3145,5000,4318,0
+116,Corporate Real Estate Management,Structural/Building Envelope,11,University-Rosedale,State of Good Repair,0,37,116,335,459,349,0,0,0,0
+117,Corporate Real Estate Management,Structural/Building Envelope,13,Toronto Centre,State of Good Repair,2074,1945,638,1031,837,672,0,0,0,0
+118,Corporate Real Estate Management,Structural/Building Envelope,18,Willowdale,State of Good Repair,2185,0,0,0,0,90,0,0,0,0
+119,Corporate Real Estate Management,Structural/Building Envelope,19,Beaches-East York,State of Good Repair,0,59,183,526,721,548,0,0,0,0
+120,Corporate Real Estate Management,Structural/Building Envelope,24,Scarborough-Guildwood,State of Good Repair,149,148,0,0,0,0,0,0,0,0
+121,Corporate Real Estate Management,Structural/Building Envelope,5,York South-Weston,State of Good Repair,0,89,274,790,1081,822,0,0,0,0
+122,Corporate Real Estate Management,Structural/Building Envelope,9,Davenport,State of Good Repair,0,53,164,473,648,493,0,0,0,0
+123,Corporate Real Estate Management,Structural/Building Envelope,CW,City Wide,State of Good Repair,16519,19110,18501,15029,13706,12199,8867,8307,12058,7064
+124,Corporate Real Estate Management,Toronto Strong Neighbourhoods Strategy,24,Scarborough-Guildwood,Service Improvement and Enhancement,210,0,0,0,0,0,0,0,0,0
+125,Corporate Real Estate Management,Toronto Strong Neighbourhoods Strategy,5,York South-Weston,Service Improvement and Enhancement,116,0,0,0,0,0,0,0,0,0
+126,Corporate Real Estate Management,Transform TO,CW,City Wide,Service Improvement and Enhancement,1036,750,750,500,500,500,500,500,250,250
+127,Corporate Real Estate Management,USR - Construction Contracts,10,Spadina-Fort York,Service Improvement and Enhancement,272,0,0,0,0,0,0,0,0,0
+128,Corporate Real Estate Management,USR - Professional Services,10,Spadina-Fort York,Service Improvement and Enhancement,206,2908,0,0,0,0,0,0,0,0
+129,Corporate Real Estate Management,Union Station East Wing,10,Spadina-Fort York,Service Improvement and Enhancement,1139,853,0,0,0,0,0,0,0,0
+130,Court Services,Administrative Penalty System (APS) Phase 3,CW,City Wide,Service Improvement and Enhancement,2000,4500,1110,0,0,0,0,0,0,0
+131,Customer Experience,311 TECHNOLOGY SOLUTION STATE OF GOOD REPAIR,CW,City Wide,Service Improvement and Enhancement,-245,0,0,0,0,0,0,0,0,0
+132,Customer Experience,INTEGRATION AND STRATEGY INITIATIVE,CW,City Wide,Service Improvement and Enhancement,-407,0,0,0,0,0,0,0,0,0
+133,Economic Development & Culture,2022 BIA Equal Share Funding,CW,City Wide,State of Good Repair,0,520,0,0,0,0,0,0,0,0
+134,Economic Development & Culture,2025 BIA Equal Share Funding,CW,City Wide,State of Good Repair,1576,0,0,0,0,0,0,0,0,0
+135,Economic Development & Culture,2026 BIA Equal Share Funding,CW,City Wide,State of Good Repair,1017,2360,0,0,0,0,0,0,0,0
+136,Economic Development & Culture,BIA Equal Share Funding,CW,City Wide,State of Good Repair,0,720,3928,3780,4380,3778,3780,3780,3780,3780
+137,Economic Development & Culture,BIA Financed Funding FF,CW,City Wide,State of Good Repair,0,0,0,2448,2448,0,2448,2448,2448,2448
+138,Economic Development & Culture,BIA Planning Act Revenues,12,Toronto-St. Pauls,State of Good Repair,200,0,0,0,0,0,0,0,0,0
+139,Economic Development & Culture,BIA Planning Act Revenues,3,Etobicoke-Lakeshore,State of Good Repair,62,0,0,0,0,0,0,0,0,0
+140,Economic Development & Culture,Collections Care,10,Spadina-Fort York,State of Good Repair,200,0,0,400,0,400,850,0,0,0
+141,Economic Development & Culture,Collections Care,8,Eglinton-Lawrence,State of Good Repair,250,100,0,0,600,300,0,400,0,0
+142,Economic Development & Culture,Collections Care,CW,City Wide,State of Good Repair,0,0,300,0,200,0,250,500,200,500
+143,Economic Development & Culture,Commercial Facade Improvement Program - CFIP,CW,City Wide,Service Improvement and Enhancement,150,470,821,1021,1021,921,1021,1021,1021,1021
+144,Economic Development & Culture,Cultural Infrastructure Development,10,Spadina-Fort York,Legislated,0,0,0,0,1729,0,0,0,0,0
+145,Economic Development & Culture,Cultural Infrastructure Development,24,Scarborough-Guildwood,Service Improvement and Enhancement,0,0,300,500,0,0,400,0,0,0
+146,Economic Development & Culture,Cultural Infrastructure Development,3,Etobicoke-Lakeshore,Growth Related,129,128,0,0,0,0,0,0,0,0
+147,Economic Development & Culture,Economic Competitiveness Data Mgnt System,CW,City Wide,Service Improvement and Enhancement,490,500,500,500,500,0,0,0,0,0
+148,Economic Development & Culture,Eglinton Crosstown BIA Streetscape Improvements,CW,City Wide,State of Good Repair,740,0,0,0,0,0,0,0,0,0
+149,Economic Development & Culture,Major Maintenance,1,Etobicoke North,State of Good Repair,0,0,0,0,600,600,0,250,500,0
+150,Economic Development & Culture,Major Maintenance,10,Spadina-Fort York,State of Good Repair,0,0,0,0,0,0,0,500,0,0
+151,Economic Development & Culture,Major Maintenance,13,Toronto Centre,State of Good Repair,0,0,100,700,2050,600,500,500,0,600
+152,Economic Development & Culture,Major Maintenance,2,Etobicoke Centre,State of Good Repair,0,0,350,0,0,300,0,500,0,0
+153,Economic Development & Culture,Major Maintenance,3,Etobicoke-Lakeshore,State of Good Repair,450,0,250,300,0,0,0,0,0,0
+154,Economic Development & Culture,Major Maintenance,CW,City Wide,Legislated,150,100,200,100,200,200,200,300,300,300
+155,Economic Development & Culture,Mural Program,CW,City Wide,Service Improvement and Enhancement,100,100,200,200,200,200,200,200,200,200
+156,Economic Development & Culture,PAR LITTLE ITALY,11,University-Rosedale,State of Good Repair,29,0,0,0,0,0,0,0,0,0
+157,Economic Development & Culture,Refurbishment and Rehabilitation,13,Toronto Centre,State of Good Repair,250,100,0,0,0,0,0,0,0,0
+158,Economic Development & Culture,Refurbishment and Rehabilitation,18,Willowdale,State of Good Repair,0,0,0,0,0,0,0,0,0,500
+159,Economic Development & Culture,Refurbishment and Rehabilitation,2,Etobicoke Centre,State of Good Repair,0,0,0,0,0,200,0,0,0,0
+160,Economic Development & Culture,Refurbishment and Rehabilitation,21,Scarborough Centre,State of Good Repair,0,0,0,0,0,0,0,0,600,500
+161,Economic Development & Culture,Refurbishment and Rehabilitation,4,Parkdale-High Park,State of Good Repair,0,0,0,0,0,0,0,0,0,500
+162,Economic Development & Culture,Refurbishment and Rehabilitation,CW,City Wide,State of Good Repair,250,250,0,0,0,0,0,0,325,500
+163,Economic Development & Culture,Restoration/Preservation of Heritage Elements,10,Spadina-Fort York,State of Good Repair,750,446,300,950,2150,550,700,1000,0,300
+164,Economic Development & Culture,Restoration/Preservation of Heritage Elements,12,Toronto-St. Pauls,State of Good Repair,3750,1100,2800,2500,2300,0,2250,4000,3000,4000
+165,Economic Development & Culture,Restoration/Preservation of Heritage Elements,13,Toronto Centre,State of Good Repair,500,684,300,0,0,0,400,0,0,0
+166,Economic Development & Culture,Restoration/Preservation of Heritage Elements,14,Toronto-Danforth,State of Good Repair,0,0,600,350,0,300,200,0,500,500
+167,Economic Development & Culture,Restoration/Preservation of Heritage Elements,15,Don Valley West,State of Good Repair,0,0,300,300,0,300,250,500,0,0
+168,Economic Development & Culture,Restoration/Preservation of Heritage Elements,17,Don Valley North,State of Good Repair,150,350,600,0,0,650,250,300,500,500
+169,Economic Development & Culture,Restoration/Preservation of Heritage Elements,18,Willowdale,State of Good Repair,0,0,550,300,300,300,450,300,500,500
+170,Economic Development & Culture,Restoration/Preservation of Heritage Elements,19,Beaches-East York,State of Good Repair,0,50,425,0,0,400,200,0,0,0
+171,Economic Development & Culture,Restoration/Preservation of Heritage Elements,2,Etobicoke Centre,State of Good Repair,150,150,0,0,0,300,100,0,0,0
+172,Economic Development & Culture,Restoration/Preservation of Heritage Elements,21,Scarborough Centre,State of Good Repair,0,0,250,400,0,300,100,0,0,0
+173,Economic Development & Culture,Restoration/Preservation of Heritage Elements,24,Scarborough-Guildwood,State of Good Repair,0,0,300,400,0,0,0,500,750,0
+174,Economic Development & Culture,Restoration/Preservation of Heritage Elements,4,Parkdale-High Park,State of Good Repair,300,600,700,0,600,600,200,0,0,0
+175,Economic Development & Culture,Restoration/Preservation of Heritage Elements,CW,City Wide,State of Good Repair,500,200,600,600,600,900,1000,625,625,600
+176,Economic Development & Culture,Service Enhancement,10,Spadina-Fort York,State of Good Repair,650,200,100,1100,400,300,500,1025,500,500
+177,Economic Development & Culture,Service Enhancement,13,Toronto Centre,Service Improvement and Enhancement,200,150,0,300,0,0,0,1000,1500,1100
+178,Economic Development & Culture,Service Enhancement,2,Etobicoke Centre,State of Good Repair,0,0,0,400,0,0,0,500,500,500
+179,Economic Development & Culture,Service Enhancement,24,Scarborough-Guildwood,State of Good Repair,0,0,0,0,0,0,400,0,500,0
+180,Economic Development & Culture,Streetscape Master Plan Program,CW,City Wide,Service Improvement and Enhancement,0,100,100,100,100,100,100,100,100,100
+181,"Environment, Climate & Forestry",Community Initiatives,CW,City Wide,Service Improvement and Enhancement,4452,3000,3000,3000,3000,3000,3000,3000,3000,3000
+182,"Environment, Climate & Forestry",Energy Retrofit Initiative,10,Spadina-Fort York,Service Improvement and Enhancement,4000,0,0,0,0,0,0,0,0,0
+183,"Environment, Climate & Forestry",Energy Retrofit Initiative,CW,City Wide,Service Improvement and Enhancement,900,100,0,0,0,0,0,0,0,0
+184,"Environment, Climate & Forestry",Renewable Energy Program,CW,City Wide,Service Improvement and Enhancement,4500,12000,10000,10000,10000,15000,15000,15000,14500,12500
+185,"Environment, Climate & Forestry",Residential Energy Retrofit Program,CW,City Wide,Service Improvement and Enhancement,2200,10200,10000,9500,0,0,0,0,0,0
+186,"Environment, Climate & Forestry",Sustainable Energy Plan - Various,CW,City Wide,Service Improvement and Enhancement,500,10000,10000,10000,10000,15000,15000,15000,14500,12500
+187,"Environment, Climate & Forestry",Transform TO,CW,City Wide,Service Improvement and Enhancement,2000,6410,0,0,0,0,0,0,0,0
+188,Exhibition Place,AUTOMOTIVE BUILDING (formerly BEANFIELD CENTRE),10,Spadina-Fort York,State of Good Repair,1850,1800,1825,1715,1800,2010,1950,2000,1700,2650
+189,Exhibition Place,BETTER LIVING CENTRE,10,Spadina-Fort York,State of Good Repair,50,0,375,600,1000,650,0,0,0,850
+190,Exhibition Place,COLISEUM COMPLEX,10,Spadina-Fort York,State of Good Repair,850,2125,2175,2590,2400,1500,1605,1900,1350,4225
+191,Exhibition Place,ENERCARE CENTRE (formerly DEC),10,Spadina-Fort York,State of Good Repair,2850,4500,4635,4565,4200,6605,5915,5780,5840,13420
+192,Exhibition Place,Elecrical Underground High Voltage Utilities,10,Spadina-Fort York,State of Good Repair,2000,2000,2000,1750,2000,2000,1300,0,0,1000
+193,Exhibition Place,FOOD BUILDING,10,Spadina-Fort York,State of Good Repair,100,820,870,900,900,1000,700,500,650,450
+194,Exhibition Place,GENERAL SERVICES BUILDING,10,Spadina-Fort York,State of Good Repair,450,350,350,350,400,475,350,0,0,1200
+195,Exhibition Place,HORSE PALACE,10,Spadina-Fort York,State of Good Repair,1400,1350,550,400,450,500,500,700,0,0
+196,Exhibition Place,M/E & COMMUNICATION INFRASTRUCTURE,10,Spadina-Fort York,State of Good Repair,2450,2150,2450,2350,2050,850,850,850,850,1500
+197,Exhibition Place,NATIONAL SOCCER STADIUM (BMO FIELD),CW,City Wide,Service Improvement and Enhancement,56100,0,0,0,0,0,0,0,0,0
+198,Exhibition Place,OTHER BUILDINGS,10,Spadina-Fort York,State of Good Repair,1300,1500,1650,2250,2300,350,635,350,3050,1350
+199,Exhibition Place,"PARKS, PARKING LOTS AND ROADS",10,Spadina-Fort York,State of Good Repair,6450,4850,7250,6650,4150,2100,2000,3100,2100,2000
+200,Exhibition Place,PRE-ENGINEERING PROGRAM,10,Spadina-Fort York,State of Good Repair,175,175,175,175,175,175,200,200,200,175
+201,Exhibition Place,PRESS BUILDING,10,Spadina-Fort York,State of Good Repair,900,100,100,200,100,100,200,150,400,0
+202,Exhibition Place,QUEEN ELIZABETH BUILDING,10,Spadina-Fort York,State of Good Repair,200,400,450,650,500,300,200,200,0,0
+203,Exhibition Place,SPECIAL PROJECTS,10,Spadina-Fort York,Service Improvement and Enhancement,1500,300,0,0,0,0,0,0,0,0
+204,Financial Operations & Control,Financial Systems Transformation,CW,City Wide,Service Improvement and Enhancement,0,9550,0,0,0,0,0,0,0,0
+205,Financial Operations & Control,PPEB Transformation Program,CW,City Wide,Service Improvement and Enhancement,227,529,0,0,0,0,0,0,0,0
+206,Financial Operations & Control,Parking Tag Mgmt Software Replacement 2031,CW,City Wide,State of Good Repair,0,0,0,0,0,500,800,440,1260,0
+207,Financial Operations & Control,Process Innovation Project,CW,City Wide,Service Improvement and Enhancement,0,1055,1041,0,0,0,0,0,0,0
+208,Financial Operations & Control,Tax Billing System Replacement 2033,CW,City Wide,State of Good Repair,0,0,0,0,0,0,0,1775,2000,200
+209,Financial Operations & Control,Tax and Utility Billing Systems Modernization,CW,City Wide,State of Good Repair,579,2091,1407,0,0,0,0,0,0,0
+210,Financial Operations & Control,Utility Billing System Replacement 2033,CW,City Wide,State of Good Repair,0,0,0,0,0,0,0,500,1775,1700
+211,Fire Services,Breathing Air Compressor Replacement,CW,City Wide,Health and Safety,86,0,0,100,0,100,0,0,100,0
+212,Fire Services,CAD Upgrade,CW,City Wide,State of Good Repair,126,0,0,0,0,0,0,0,0,0
+213,Fire Services,Defibrillators Lifecycle Replacement,CW,City Wide,Health and Safety,0,0,1100,0,0,0,0,0,0,0
+214,Fire Services,Flemingdon Park New Fire Station & Truck,CW,City Wide,Service Improvement and Enhancement,22,3350,8050,0,0,0,0,0,0,0
+215,Fire Services,HUSAR Building Expansion,CW,City Wide,Growth Related,6,0,0,0,0,0,0,0,0,0
+216,Fire Services,Heavy Duty Vehicle Column Lifts (Replacement),CW,City Wide,Health and Safety,0,71,78,170,0,0,0,0,0,301
+217,Fire Services,Helmet Replacement,CW,City Wide,Health and Safety,0,2000,0,0,0,0,0,0,0,0
+218,Fire Services,Lifecycle Replacement of SCBA,CW,City Wide,Health and Safety,0,3500,3500,3500,0,0,0,0,0,0
+219,Fire Services,Mass Spectrometer CBRNE Equipment,CW,City Wide,Health and Safety,388,194,0,0,0,0,0,0,0,0
+220,Fire Services,Minor Building Repair Need,CW,City Wide,State of Good Repair,100,100,100,100,100,100,100,100,100,100
+221,Fire Services,Mobile Radios Lifecycle Replacement,CW,City Wide,Health and Safety,0,0,0,2700,0,0,0,0,0,0
+222,Fire Services,New Highrise Truck,CW,City Wide,Health and Safety,0,0,3300,0,0,0,0,0,0,0
+223,Fire Services,Personal Protection Equipment Replacement,CW,City Wide,Health and Safety,4155,3287,0,0,5000,5000,0,0,0,0
+224,Fire Services,REPLACEMENT OF PORTABLE RADIOS,CW,City Wide,Health and Safety,0,0,0,5050,0,0,0,0,0,0
+225,Fire Services,Remotely Piloted Aircraft Systems (RPAS),CW,City Wide,Health and Safety,254,0,0,0,0,0,0,0,0,0
+226,Fire Services,Replacement of CBRNE Equipment,CW,City Wide,Health and Safety,0,500,0,0,0,0,0,0,0,0
+227,Fire Services,Replacement of HUSAR Equipment,CW,City Wide,Legislated,50,50,50,50,50,50,50,50,50,50
+228,Fire Services,The purchase of gas metres for fire investigators,CW,City Wide,Health and Safety,0,0,0,0,0,0,0,100,0,0
+229,Fire Services,Thermal Imaging Cameras,CW,City Wide,Health and Safety,0,0,250,0,0,0,0,300,0,0
+230,Fire Services,Toronto Fire Services Security Program,CW,City Wide,Health and Safety,425,355,150,150,250,250,250,150,150,0
+231,Fire Services,Toronto Radio Infrastructure Project (TRIP),CW,City Wide,State of Good Repair,3917,2848,208,208,0,0,0,0,0,0
+232,Fire Services,Training Simulators and Facilities Rehabilitation,CW,City Wide,State of Good Repair,100,100,100,100,100,100,100,100,100,100
+233,Fleet Services,2026 CB - Pilot: Hydrogen Fuel Cell Technology,CW,City Wide,State of Good Repair,600,1700,2200,0,0,0,0,0,0,0
+234,Fleet Services,2026 CB - ZEV Charging Infrastructure,CW,City Wide,State of Good Repair,6781,12910,11365,11830,12545,9667,7638,7851,7865,11823
+235,Fleet Services,2026 CB Micromobility pilots and program supports,CW,City Wide,Service Improvement and Enhancement,525,700,700,350,350,0,0,0,0,0
+236,Fleet Services,Addressing Aging Backlog,CW,City Wide,State of Good Repair,20110,10455,21055,5000,5000,5000,5000,457,0,0
+237,Fleet Services,Arena Boards - Replacement of Ice Resurfacers,CW,City Wide,State of Good Repair,0,942,265,265,265,265,265,265,226,265
+238,Fleet Services,Clerks - Fleet Replacement,CW,City Wide,State of Good Repair,0,307,312,113,113,56,0,0,227,234
+239,Fleet Services,Convert SWM Refuse Collection Vehicles,CW,City Wide,State of Good Repair,5323,61,61,0,0,0,0,0,0,0
+240,Fleet Services,EDCT - Fleet Replacement,CW,City Wide,State of Good Repair,0,194,0,136,172,134,0,0,377,0
+241,Fleet Services,Ellesmere Tool Replacement,CW,City Wide,State of Good Repair,340,0,0,0,0,0,0,0,0,0
+242,Fleet Services,Engineering & Construction Serv Fleet Replacement,CW,City Wide,State of Good Repair,553,742,115,975,873,149,0,1399,590,0
+243,Fleet Services,Exhibition Place - Fleet Replacement,CW,City Wide,State of Good Repair,325,375,375,375,400,375,375,375,375,375
+244,Fleet Services,Facilities Mgmt & Real Estate - Fleet Replacement,CW,City Wide,State of Good Repair,214,3278,2092,1383,1204,1902,989,643,1512,2299
+245,Fleet Services,Ferry Fleet Replacement & JLFT Improvement Proj,CW,City Wide,State of Good Repair,1150,4360,9170,8480,40000,42000,42000,11500,0,0
+246,Fleet Services,Fire-Fleet Replacement,CW,City Wide,State of Good Repair,261,4500,33206,21542,36600,8817,16058,24744,21814,30130
+247,Fleet Services,Fleet - Tools & Equipment,CW,City Wide,State of Good Repair,342,119,255,100,307,252,293,293,244,343
+248,Fleet Services,Fleet Office Modernization Plan - 2019,CW,City Wide,State of Good Repair,275,100,100,100,100,100,100,100,100,100
+249,Fleet Services,Fleet Replacement - Insurance Contingency,CW,City Wide,State of Good Repair,250,125,0,0,0,0,0,0,0,0
+250,Fleet Services,Fleet Services - Fleet Replacement,CW,City Wide,State of Good Repair,652,932,173,1766,0,1061,0,107,63,209
+251,Fleet Services,Fleet Transition to ZEV,CW,City Wide,State of Good Repair,4004,4314,5132,9388,9765,36757,17546,67941,44621,0
+252,Fleet Services,Fleet Vendor Portal Management,CW,City Wide,Service Improvement and Enhancement,32,32,32,0,0,0,0,0,0,0
+253,Fleet Services,"Fuel Site Closures, Upgrades & Replacement",CW,City Wide,State of Good Repair,2001,2000,319,3142,3299,3464,2429,3819,4010,4211
+254,Fleet Services,Information & Technology - Fleet Replacement,CW,City Wide,State of Good Repair,0,79,0,0,0,0,0,0,0,104
+255,Fleet Services,Library - Fleet Replacement,CW,City Wide,State of Good Repair,1621,3988,1650,1697,1504,1221,1268,678,845,0
+256,Fleet Services,Maximize CNG Fleet,CW,City Wide,State of Good Repair,142,142,142,950,1080,80,80,320,320,0
+257,Fleet Services,Municipal Licensing & Standards-Fleet Replacement,CW,City Wide,State of Good Repair,884,7891,2461,1088,1805,881,2235,665,1264,6995
+258,Fleet Services,PPF&A - Fleet Replacement,CW,City Wide,State of Good Repair,0,0,0,0,86,0,0,0,0,0
+259,Fleet Services,Paramedics-Fleet Replacement,CW,City Wide,State of Good Repair,23800,10380,20960,22140,26940,33580,36580,37060,38100,39020
+260,Fleet Services,"Parks, Forestry & Recreation-Fleet Replacement",CW,City Wide,State of Good Repair,2448,15857,11715,5457,6988,4871,5095,6219,13000,12470
+261,Fleet Services,Public Health - Fleet Replacement,CW,City Wide,State of Good Repair,256,254,0,0,101,0,211,0,232,454
+262,Fleet Services,Purchasing & Materials Mgmt- Fleet Replacement,CW,City Wide,State of Good Repair,362,148,0,439,20,298,670,0,70,194
+263,Fleet Services,"Shelter, Support & Housing Admin-Fleet Replacement",CW,City Wide,State of Good Repair,1013,343,330,0,408,0,0,0,657,0
+264,Fleet Services,Sideguards Retrofit,CW,City Wide,Health and Safety,2011,1707,0,0,0,0,0,0,0,0
+265,Fleet Services,Solid Waste - Fleet Replacement,CW,City Wide,State of Good Repair,9221,18682,17795,39332,29106,41712,42263,48138,41331,37759
+266,Fleet Services,Sustainment of Fleet & Fuel System Intregration,CW,City Wide,Service Improvement and Enhancement,440,439,439,0,0,0,0,0,0,0
+267,Fleet Services,Toronto Building - Fleet Replacement,CW,City Wide,State of Good Repair,56,951,288,0,0,0,0,0,0,1324
+268,Fleet Services,Toronto Community Housing Corp.- Fleet Replacement,CW,City Wide,State of Good Repair,0,1904,1096,1532,2053,2671,2688,3249,3224,3644
+269,Fleet Services,Toronto Water - Fleet Replacement,CW,City Wide,State of Good Repair,4957,16097,12504,17642,18125,11199,18379,17986,11914,8689
+270,Fleet Services,Transportation-Fleet Replacement,CW,City Wide,State of Good Repair,2755,18242,19061,18371,13484,5218,7272,7974,7106,16113
+271,Fleet Services,ZEV Charging Infrastructure,CW,City Wide,Legislated,2000,2000,0,0,0,0,0,0,0,0
+272,Fleet Services,ZEV Fleet Replacement,CW,City Wide,Legislated,125,0,0,0,0,0,0,0,0,0
+273,Fleet Services,Zoo-Fleet Replacement,CW,City Wide,State of Good Repair,1245,431,490,710,700,496,498,502,490,529
+274,Housing Secretariat,Choice Based Housing Access System,CW,City Wide,Service Improvement and Enhancement,1512,2308,285,0,0,0,0,0,0,0
+275,Housing Secretariat,Emergency Housing Action,CW,City Wide,Growth Related,16546,13155,9634,0,0,0,0,0,0,0
+276,Housing Secretariat,Housing Now,CW,City Wide,Growth Related,29278,65971,87160,54533,61046,27418,15215,10156,5082,5237
+277,Housing Secretariat,Modular Housing,CW,City Wide,Growth Related,3042,0,0,0,0,0,0,0,0,0
+278,Housing Secretariat,Non-TCA HS Third Party Grants Funding,CW,City Wide,Growth Related,117915,253616,94592,26216,6738,5270,0,0,0,0
+279,Housing Secretariat,Rapid Housing Initiative,CW,City Wide,Growth Related,-2092,34444,34996,0,0,0,0,0,0,0
+280,Housing Secretariat,Rental Development,CW,City Wide,Growth Related,31756,88031,75732,37423,200,3120,17680,0,0,0
+281,Office of the Chief Financial Officer and Treasurer,Budget Tool Revitalization (BTR),CW,City Wide,Service Improvement and Enhancement,11172,13609,5249,6054,0,0,0,0,0,0
+282,Office of the Chief Financial Officer and Treasurer,Enterprise Risk Management Software Solution,CW,City Wide,Service Improvement and Enhancement,260,907,206,0,0,0,0,0,0,0
+283,Office of the Chief Financial Officer and Treasurer,Investment & Debt Mgmt System Replacement 2027,CW,City Wide,State of Good Repair,0,600,0,0,0,0,0,0,0,0
+284,Office of the Chief Financial Officer and Treasurer,Risk Mgmt Information System Replacement 2028,CW,City Wide,State of Good Repair,0,0,400,0,0,0,0,0,0,0
+285,Office of the Chief Financial Officer and Treasurer,Supply Chain Management Transformation,CW,City Wide,Service Improvement and Enhancement,1466,2200,2200,2419,0,0,0,0,0,0
+286,Parks & Recreation,Arena,16,Don Valley East,Service Improvement and Enhancement,2700,37500,35650,35600,35400,25900,0,0,0,0
+287,Parks & Recreation,Arena,2,Etobicoke Centre,Growth Related,3000,0,0,0,0,0,0,0,0,0
+288,Parks & Recreation,Arena,21,Scarborough Centre,Growth Related,50,4000,4000,0,0,0,0,0,0,0
+289,Parks & Recreation,Arena,22,Scarborough-Agincourt,Growth Related,154,3363,3363,0,0,0,0,0,0,0
+290,Parks & Recreation,Arena,7,Humber River-Black Creek,Growth Related,105,4100,3550,0,0,0,0,0,0,0
+291,Parks & Recreation,Arena,CW,City Wide,Growth Related,0,0,0,0,375,5880,0,65,735,800
+292,Parks & Recreation,Community Centres,11,University-Rosedale,Growth Related,500,1500,3576,12100,27100,32099,31123,25000,5000,0
+293,Parks & Recreation,Community Centres,13,Toronto Centre,Service Improvement and Enhancement,4111,18900,24600,25200,25200,5000,0,0,0,0
+294,Parks & Recreation,Community Centres,15,Don Valley West,Growth Related,20,180,0,0,0,350,4150,0,0,0
+295,Parks & Recreation,Community Centres,18,Willowdale,Growth Related,0,0,0,0,0,0,0,0,0,5000
+296,Parks & Recreation,Community Centres,19,Beaches-East York,State of Good Repair,100,250,700,2650,24500,30950,31850,26500,1500,0
+297,Parks & Recreation,Community Centres,2,Etobicoke Centre,Growth Related,0,0,0,0,0,0,0,28750,28750,28750
+298,Parks & Recreation,Community Centres,20,Scarborough Southwest,Growth Related,300,0,0,0,0,0,0,0,7337,9587
+299,Parks & Recreation,Community Centres,24,Scarborough-Guildwood,Growth Related,0,0,0,0,0,0,0,0,150,0
+300,Parks & Recreation,Community Centres,3,Etobicoke-Lakeshore,Growth Related,1253,29700,0,0,0,0,0,0,0,0
+301,Parks & Recreation,Community Centres,4,Parkdale-High Park,Growth Related,2325,21930,29500,47145,46100,52600,10200,0,0,0
+302,Parks & Recreation,Community Centres,5,York South-Weston,Growth Related,0,0,0,0,0,0,0,0,7337,10187
+303,Parks & Recreation,Community Centres,6,York Centre,Growth Related,1000,2500,1500,2500,25500,27500,27500,25000,2000,0
+304,Parks & Recreation,Community Centres,7,Humber River-Black Creek,Growth Related,21108,30250,37000,30040,0,0,0,0,0,0
+305,Parks & Recreation,Community Centres,8,Eglinton-Lawrence,Growth Related,601,3175,24165,24165,24165,24165,26165,0,0,0
+306,Parks & Recreation,Community Centres,CW,City Wide,Growth Related,0,0,0,0,0,0,0,0,250,0
+307,Parks & Recreation,Environmental Initiatives,15,Don Valley West,Service Improvement and Enhancement,1028,550,0,0,0,0,0,0,0,0
+308,Parks & Recreation,Environmental Initiatives,CW,City Wide,State of Good Repair,13235,13029,20440,9790,10298,100,100,100,100,100
+309,Parks & Recreation,Facility Components,10,Spadina-Fort York,Service Improvement and Enhancement,100,0,0,0,0,0,0,0,0,0
+310,Parks & Recreation,Facility Components,14,Toronto-Danforth,State of Good Repair,600,200,0,0,0,0,0,0,0,0
+311,Parks & Recreation,Facility Components,4,Parkdale-High Park,State of Good Repair,400,3405,3157,0,0,0,0,0,0,0
+312,Parks & Recreation,Facility Components,CW,City Wide,State of Good Repair,120731,191336,170330,150523,115850,150752,136714,138925,168257,155632
+313,Parks & Recreation,Information Technology,CW,City Wide,Service Improvement and Enhancement,22028,20116,17749,6490,3628,2536,1000,1000,1000,0
+314,Parks & Recreation,Land Acquisition,10,Spadina-Fort York,Growth Related,0,0,3200,0,0,0,0,0,0,0
+315,Parks & Recreation,Land Acquisition,11,University-Rosedale,Service Improvement and Enhancement,90,60,0,0,0,0,0,0,0,0
+316,Parks & Recreation,Land Acquisition,12,Toronto-St. Pauls,Growth Related,2210,1384,3106,0,0,0,0,0,0,0
+317,Parks & Recreation,Land Acquisition,18,Willowdale,Growth Related,263,0,0,0,0,0,0,0,0,0
+318,Parks & Recreation,Land Acquisition,20,Scarborough Southwest,Service Improvement and Enhancement,0,25,475,500,500,0,0,0,0,0
+319,Parks & Recreation,Land Acquisition,24,Scarborough-Guildwood,Legislated,0,0,200,0,0,0,0,0,0,0
+320,Parks & Recreation,Land Acquisition,3,Etobicoke-Lakeshore,Service Improvement and Enhancement,100,300,2000,0,0,0,0,0,0,0
+321,Parks & Recreation,Land Acquisition,5,York South-Weston,Service Improvement and Enhancement,50,150,200,1600,0,0,0,0,0,0
+322,Parks & Recreation,Land Acquisition,8,Eglinton-Lawrence,Service Improvement and Enhancement,50,50,50,0,0,0,0,0,0,0
+323,Parks & Recreation,Land Acquisition,9,Davenport,Growth Related,1821,0,0,0,0,0,0,0,0,0
+324,Parks & Recreation,Land Acquisition,CW,City Wide,Growth Related,15000,16500,30000,30000,30000,30000,30000,30000,50192,35000
+325,Parks & Recreation,Outdoor Recreation Centres,10,Spadina-Fort York,Service Improvement and Enhancement,2200,800,0,0,0,0,0,0,0,0
+326,Parks & Recreation,Outdoor Recreation Centres,11,University-Rosedale,Growth Related,0,25,375,0,0,0,0,0,0,0
+327,Parks & Recreation,Outdoor Recreation Centres,12,Toronto-St. Pauls,Growth Related,505,240,500,2325,0,0,0,0,0,0
+328,Parks & Recreation,Outdoor Recreation Centres,14,Toronto-Danforth,Growth Related,1000,1000,1750,1000,0,0,0,0,0,0
+329,Parks & Recreation,Outdoor Recreation Centres,16,Don Valley East,Growth Related,0,335,0,0,0,0,0,0,0,0
+330,Parks & Recreation,Outdoor Recreation Centres,19,Beaches-East York,Growth Related,35,1419,0,0,0,0,0,0,0,0
+331,Parks & Recreation,Outdoor Recreation Centres,2,Etobicoke Centre,Growth Related,775,7340,7825,1220,0,0,0,0,0,0
+332,Parks & Recreation,Outdoor Recreation Centres,20,Scarborough Southwest,Service Improvement and Enhancement,5646,1000,0,0,0,0,0,0,0,0
+333,Parks & Recreation,Outdoor Recreation Centres,22,Scarborough-Agincourt,Growth Related,124,1830,9846,3000,0,0,0,0,0,0
+334,Parks & Recreation,Outdoor Recreation Centres,23,Scarborough-North,Growth Related,0,50,350,0,0,0,0,0,0,0
+335,Parks & Recreation,Outdoor Recreation Centres,24,Scarborough-Guildwood,Growth Related,1180,1700,0,0,0,0,0,0,0,0
+336,Parks & Recreation,Outdoor Recreation Centres,3,Etobicoke-Lakeshore,Service Improvement and Enhancement,3220,6947,3175,0,0,0,0,0,0,0
+337,Parks & Recreation,Outdoor Recreation Centres,4,Parkdale-High Park,State of Good Repair,200,1000,0,0,0,0,0,0,0,0
+338,Parks & Recreation,Outdoor Recreation Centres,5,York South-Weston,Service Improvement and Enhancement,176,0,0,0,0,0,0,0,0,0
+339,Parks & Recreation,Outdoor Recreation Centres,CW,City Wide,Service Improvement and Enhancement,18852,25965,33132,35210,33962,8591,6942,6345,6714,3777
+340,Parks & Recreation,Park Development,10,Spadina-Fort York,Service Improvement and Enhancement,17520,45120,57711,15143,6259,1389,2349,7733,1942,0
+341,Parks & Recreation,Park Development,11,University-Rosedale,Service Improvement and Enhancement,3270,13192,0,0,0,0,0,0,0,0
+342,Parks & Recreation,Park Development,12,Toronto-St. Pauls,Growth Related,196,75,450,0,0,0,0,0,0,0
+343,Parks & Recreation,Park Development,13,Toronto Centre,Service Improvement and Enhancement,3840,5515,3925,0,2452,3800,3900,0,0,0
+344,Parks & Recreation,Park Development,14,Toronto-Danforth,Growth Related,3336,4202,7720,7000,0,0,0,0,0,0
+345,Parks & Recreation,Park Development,15,Don Valley West,Service Improvement and Enhancement,57,2171,6200,2500,2000,0,0,0,0,0
+346,Parks & Recreation,Park Development,16,Don Valley East,Growth Related,450,900,0,0,0,0,0,0,0,0
+347,Parks & Recreation,Park Development,17,Don Valley North,Service Improvement and Enhancement,1242,0,113,0,0,0,0,0,0,0
+348,Parks & Recreation,Park Development,18,Willowdale,Growth Related,2517,907,2950,2200,500,4000,5400,0,0,0
+349,Parks & Recreation,Park Development,2,Etobicoke Centre,Growth Related,7006,7939,2100,0,0,0,0,0,0,0
+350,Parks & Recreation,Park Development,20,Scarborough Southwest,Growth Related,459,50,0,0,0,0,0,0,0,0
+351,Parks & Recreation,Park Development,21,Scarborough Centre,Service Improvement and Enhancement,566,4139,0,0,0,0,0,0,0,0
+352,Parks & Recreation,Park Development,24,Scarborough-Guildwood,Service Improvement and Enhancement,890,175,450,90,1419,700,0,0,0,0
+353,Parks & Recreation,Park Development,3,Etobicoke-Lakeshore,Growth Related,2347,10351,1810,0,0,0,0,0,0,0
+354,Parks & Recreation,Park Development,4,Parkdale-High Park,Service Improvement and Enhancement,695,1850,3850,3850,0,0,0,0,0,0
+355,Parks & Recreation,Park Development,5,York South-Weston,Growth Related,1785,567,1123,500,500,0,0,0,0,0
+356,Parks & Recreation,Park Development,6,York Centre,Growth Related,1436,0,0,0,0,0,0,0,0,0
+357,Parks & Recreation,Park Development,7,Humber River-Black Creek,Growth Related,1200,775,550,0,0,0,0,0,0,0
+358,Parks & Recreation,Park Development,8,Eglinton-Lawrence,Growth Related,7629,5105,3394,0,0,0,575,2500,6538,0
+359,Parks & Recreation,Park Development,9,Davenport,Growth Related,6609,2670,6420,5025,0,0,0,0,0,0
+360,Parks & Recreation,Park Development,CW,City Wide,Service Improvement and Enhancement,21690,12290,13553,9265,9200,8765,8780,8110,8110,8110
+361,Parks & Recreation,Parking Lots and Tennis Courts,11,University-Rosedale,Growth Related,540,0,0,0,0,0,0,0,0,0
+362,Parks & Recreation,Parking Lots and Tennis Courts,20,Scarborough Southwest,State of Good Repair,20,480,0,0,0,0,0,0,0,0
+363,Parks & Recreation,Parking Lots and Tennis Courts,22,Scarborough-Agincourt,Growth Related,0,50,1010,0,0,0,0,0,0,0
+364,Parks & Recreation,Parking Lots and Tennis Courts,23,Scarborough-North,Growth Related,122,128,0,0,0,0,0,0,0,0
+365,Parks & Recreation,Parking Lots and Tennis Courts,CW,City Wide,Growth Related,0,2160,0,0,60,1040,0,0,0,0
+366,Parks & Recreation,Playgrounds/Waterplay,11,University-Rosedale,Service Improvement and Enhancement,70,1304,50,0,0,0,0,0,0,0
+367,Parks & Recreation,Playgrounds/Waterplay,12,Toronto-St. Pauls,Growth Related,50,150,0,0,0,0,0,0,0,0
+368,Parks & Recreation,Playgrounds/Waterplay,15,Don Valley West,Growth Related,0,0,0,75,1375,50,0,0,0,0
+369,Parks & Recreation,Playgrounds/Waterplay,16,Don Valley East,Growth Related,1100,1515,0,0,0,0,0,0,0,0
+370,Parks & Recreation,Playgrounds/Waterplay,19,Beaches-East York,Service Improvement and Enhancement,1046,0,0,0,0,0,0,0,0,0
+371,Parks & Recreation,Playgrounds/Waterplay,2,Etobicoke Centre,Growth Related,750,0,0,0,90,1400,60,0,0,0
+372,Parks & Recreation,Playgrounds/Waterplay,20,Scarborough Southwest,Growth Related,100,200,0,0,0,0,0,0,0,0
+373,Parks & Recreation,Playgrounds/Waterplay,21,Scarborough Centre,Service Improvement and Enhancement,250,600,0,0,0,90,1424,60,0,0
+374,Parks & Recreation,Playgrounds/Waterplay,23,Scarborough-North,Growth Related,75,1305,0,0,0,0,0,0,0,0
+375,Parks & Recreation,Playgrounds/Waterplay,24,Scarborough-Guildwood,Service Improvement and Enhancement,220,1020,0,0,0,0,0,0,0,0
+376,Parks & Recreation,Playgrounds/Waterplay,25,Scarborough-Rouge Park,Service Improvement and Enhancement,272,0,0,0,0,0,0,0,0,0
+377,Parks & Recreation,Playgrounds/Waterplay,8,Eglinton-Lawrence,Service Improvement and Enhancement,70,1480,0,0,0,0,0,0,0,0
+378,Parks & Recreation,Playgrounds/Waterplay,9,Davenport,State of Good Repair,100,400,1000,0,0,0,0,0,0,0
+379,Parks & Recreation,Playgrounds/Waterplay,CW,City Wide,Service Improvement and Enhancement,17633,11940,12820,12000,10560,8970,11060,9350,11040,8380
+380,Parks & Recreation,Pool,10,Spadina-Fort York,Service Improvement and Enhancement,0,0,0,300,2250,2250,2250,1342,13207,30992
+381,Parks & Recreation,Pool,12,Toronto-St. Pauls,Growth Related,27471,7672,0,0,0,0,0,0,0,0
+382,Parks & Recreation,Pool,18,Willowdale,Service Improvement and Enhancement,200,0,0,0,0,0,0,0,0,0
+383,Parks & Recreation,Special Facilities,10,Spadina-Fort York,Service Improvement and Enhancement,550,0,0,0,0,0,0,0,0,0
+384,Parks & Recreation,Special Facilities,13,Toronto Centre,Service Improvement and Enhancement,905,0,0,0,0,0,0,0,0,0
+385,Parks & Recreation,Special Facilities,4,Parkdale-High Park,Service Improvement and Enhancement,5000,5033,0,0,0,0,0,0,0,0
+386,Parks & Recreation,Special Facilities,CW,City Wide,State of Good Repair,500,8450,12780,13500,10000,9999,8999,999,0,0
+387,Parks & Recreation,Trails & Pathways,10,Spadina-Fort York,Service Improvement and Enhancement,200,0,1000,0,0,0,0,0,0,0
+388,Parks & Recreation,Trails & Pathways,3,Etobicoke-Lakeshore,Service Improvement and Enhancement,0,0,0,0,100,0,0,0,0,0
+389,Parks & Recreation,Trails & Pathways,CW,City Wide,Service Improvement and Enhancement,4377,322,992,0,0,0,0,0,0,0
+390,Sankofa Square,Costs of Maintaining SOGR,13,Toronto Centre,State of Good Repair,35,0,7,245,0,100,0,30,0,0
+391,Scarborough Subway Extension,Scarborough Subway Extension,CW,City Wide,State of Good Repair,33973,17034,0,0,0,0,0,0,0,0
+392,Seniors Services and Long-Term Care,4610 Finch Ave East,23,Scarborough-North,Growth Related,25836,77130,119981,119981,79710,0,0,0,0,0
+393,Seniors Services and Long-Term Care,Building Health & Safety,CW,City Wide,Health and Safety,715,632,4561,5000,5000,4826,4826,4826,4826,3000
+394,Seniors Services and Long-Term Care,Building SOGR,CW,City Wide,State of Good Repair,4765,5214,5361,4999,4999,5172,6172,6172,6172,7999
+395,Seniors Services and Long-Term Care,Kipling Acres Shell Space,1,Etobicoke North,Growth Related,990,6748,4090,0,0,0,0,0,0,0
+396,Seniors Services and Long-Term Care,SPIF Community Parkland,1,Etobicoke North,State of Good Repair,1198,1275,0,0,0,0,0,0,0,0
+397,Spadina Subway Extension,Spadina Subway Extension VCC,CW,City Wide,Growth Related,934,49765,0,0,0,0,0,0,0,0
+398,Technology Services,Application Systems,CW,City Wide,Service Improvement and Enhancement,4683,5819,4656,1627,135,0,0,0,0,0
+399,Technology Services,Asset Lifecycle Management,CW,City Wide,State of Good Repair,21723,21693,28648,34046,35489,29833,32449,28922,31670,32841
+400,Technology Services,BUSINESS SUSTAINMENT SYSTEMS,CW,City Wide,Service Improvement and Enhancement,221,233,0,0,0,0,0,0,0,0
+401,Technology Services,CXD Projects,CW,City Wide,Growth Related,1061,3523,3048,0,0,0,0,0,0,0
+402,Technology Services,Corporate Initiatives,CW,City Wide,Service Improvement and Enhancement,14222,10317,7562,8377,12412,7012,5675,8040,8445,6862
+403,Technology Services,Corporate Planning & Management,CW,City Wide,Service Improvement and Enhancement,952,1656,1995,2138,299,0,0,0,0,0
+404,Technology Services,Data & Analytics,CW,City Wide,Service Improvement and Enhancement,1968,4026,5490,4664,3367,3367,3367,4653,0,0
+405,Technology Services,Data Centralization,CW,City Wide,Service Improvement and Enhancement,594,750,0,0,0,0,0,0,0,0
+406,Technology Services,Digital Modernization,CW,City Wide,State of Good Repair,726,1017,1803,0,0,0,0,0,0,0
+407,Technology Services,Engagement & Innovation,CW,City Wide,Service Improvement and Enhancement,1229,1381,1276,1276,1250,0,0,0,0,0
+408,Technology Services,Enterprise Capabilities,CW,City Wide,State of Good Repair,32841,34327,39707,32479,752,187,0,0,0,0
+409,Technology Services,Fleet Services,CW,City Wide,Service Improvement and Enhancement,567,575,0,0,0,0,0,0,0,0
+410,Technology Services,Foundational Technologies,CW,City Wide,State of Good Repair,8802,12099,8952,7898,6574,5279,2967,2967,2967,2967
+411,Technology Services,Legal Services,CW,City Wide,State of Good Repair,128,9,0,0,0,0,0,0,0,0
+412,Technology Services,Microsoft Access Application,CW,City Wide,State of Good Repair,1800,1363,1363,1363,147,0,0,0,0,0
+413,Technology Services,Network Upgrade,CW,City Wide,State of Good Repair,617,1330,1355,357,0,0,0,0,0,0
+414,Technology Services,Risk Management,CW,City Wide,Service Improvement and Enhancement,462,907,811,0,0,0,0,0,0,0
+415,Technology Services,Strategic Communication,CW,City Wide,Service Improvement and Enhancement,743,943,0,0,0,0,0,0,0,0
+416,Technology Services,Technology Infrastructure,CW,City Wide,State of Good Repair,1392,1186,886,343,0,0,0,0,0,0
+417,Technology Services,Technology Modernization,CW,City Wide,Service Improvement and Enhancement,18315,16116,12350,11880,4010,1855,1000,1000,1000,1000
+418,Toronto & Region Conservation Authority,BLACK CREEK PIONEER VILLAGE RETROFIT,7,Humber River-Black Creek,State of Good Repair,382,393,405,417,430,443,456,470,484,499
+419,Toronto & Region Conservation Authority,CRITICAL EROSION #2 WATER FUNDED ENHANCEMENTS,CW,City Wide,State of Good Repair,10900,11000,11000,11000,11000,11000,11000,11000,11000,11000
+420,Toronto & Region Conservation Authority,GREENSPACE LAND ACQUISITION (Toronto Share),CW,City Wide,State of Good Repair,64,64,64,64,64,64,64,64,64,64
+421,Toronto & Region Conservation Authority,LIVING CITY ACTION PLAN,CW,City Wide,State of Good Repair,4371,4281,4383,4176,4260,4355,4439,4526,4632,4720
+422,Toronto & Region Conservation Authority,TRCA - Asset & Infrastructure Management Plan,20,Scarborough Southwest,Service Improvement and Enhancement,7000,7000,7000,7000,7000,7000,7000,7000,7000,3000
+423,Toronto & Region Conservation Authority,TRCA - Asset & Infrastructure Management Plan,24,Scarborough-Guildwood,Service Improvement and Enhancement,1543,2000,1225,0,0,0,0,0,0,0
+424,Toronto & Region Conservation Authority,TRCA ADMINISTRATIVE INFRASTRUCTURE PROJECT,7,Humber River-Black Creek,Growth Related,962,962,962,962,962,962,962,962,962,962
+425,Toronto & Region Conservation Authority,TRCA ADMINISTRATIVE INFRASTRUCTURE PROJECT,CW,City Wide,State of Good Repair,641,641,641,641,641,641,641,641,641,641
+426,Toronto & Region Conservation Authority,TRCA INFORMATION TECHNOLOGY,CW,City Wide,State of Good Repair,320,320,320,320,320,320,320,320,320,320
+427,Toronto & Region Conservation Authority,WATERFRONT & VALLEY EROSION CONTROL,CW,City Wide,State of Good Repair,2420,2420,2420,2420,2420,2420,2420,2420,2420,2420
+428,Toronto & Region Conservation Authority,WATERFRONT DEVELOPMENT,14,Toronto-Danforth,Service Improvement and Enhancement,1876,1913,2418,2510,2560,2612,2649,2709,2771,1447
+429,Toronto & Region Conservation Authority,WATERFRONT DEVELOPMENT,19,Beaches-East York,State of Good Repair,250,250,250,250,250,250,250,250,250,250
+430,Toronto & Region Conservation Authority,WATERFRONT DEVELOPMENT,CW,City Wide,State of Good Repair,536,539,542,545,548,551,555,559,563,567
+431,Toronto Community Housing Corporation,TCHC Building Repair Capital,17,Don Valley North,State of Good Repair,5500,7750,750,0,0,0,0,0,0,0
+432,Toronto Community Housing Corporation,TCHC Building Repair Capital,2,Etobicoke Centre,State of Good Repair,1000,5550,8500,4500,0,0,0,0,0,0
+433,Toronto Community Housing Corporation,TCHC Building Repair Capital,CW,City Wide,State of Good Repair,201982,213306,199209,186737,184594,174360,174360,181360,160000,160000
+434,Toronto Community Housing Corporation,TCHC Community and Tennant Support,CW,City Wide,Service Improvement and Enhancement,5187,3549,3637,0,0,0,0,0,0,0
+435,Toronto Community Housing Corporation,TCHC Corporate Capital,CW,City Wide,Service Improvement and Enhancement,1747,2172,793,0,0,0,0,0,0,0
+436,Toronto Community Housing Corporation,TCHC Development Capital Projects,CW,City Wide,Service Improvement and Enhancement,56913,101038,64144,124706,38620,0,37410,118,0,0
+437,Toronto Community Housing Corporation,TCHC IT Capital,CW,City Wide,Service Improvement and Enhancement,12068,4747,4329,0,0,0,0,0,0,0
+438,Toronto Community Housing Corporation,TCHC Regent Park Energy Inc. (RPEI),13,Toronto Centre,Growth Related,8865,9157,0,0,0,0,0,0,0,0
+439,Toronto Cyber Security,Corporate Planning & Management,CW,City Wide,Service Improvement and Enhancement,3096,2182,100,1789,0,0,0,0,0,0
+440,Toronto Employment & Social Services,Leasehold Improvements,12,Toronto-St. Pauls,Service Improvement and Enhancement,200,3200,1000,0,0,0,0,0,0,0
+441,Toronto Employment & Social Services,Leasehold Improvements,18,Willowdale,Service Improvement and Enhancement,0,3000,1000,0,0,0,0,0,0,0
+442,Toronto Paramedic Services,1050 Ellesmere Road,21,Scarborough Centre,Growth Related,50,950,3000,1000,0,0,0,0,0,0
+443,Toronto Paramedic Services,"235 Cibola Avenue, Ward Island",10,Spadina-Fort York,Growth Related,200,500,3000,500,0,0,0,0,0,0
+444,Toronto Paramedic Services,Additional Ambulances,CW,City Wide,Growth Related,2800,2800,2800,2800,2800,2800,2800,2800,2800,2800
+445,Toronto Paramedic Services,Additional ERVs,CW,City Wide,Growth Related,780,780,780,780,780,780,780,780,780,780
+446,Toronto Paramedic Services,Ambulance Post Program,1,Etobicoke North,Growth Related,500,10000,3000,0,0,0,0,0,0,0
+447,Toronto Paramedic Services,Ambulance Post Program,16,Don Valley East,Growth Related,0,500,1350,1025,0,0,0,0,0,0
+448,Toronto Paramedic Services,Ambulance Post Program,23,Scarborough-North,Growth Related,500,2000,4000,2500,0,0,0,0,0,0
+449,Toronto Paramedic Services,Ambulance Post Program,3,Etobicoke-Lakeshore,Growth Related,0,200,0,0,0,0,0,0,0,0
+450,Toronto Paramedic Services,Asset Tracking,CW,City Wide,Service Improvement and Enhancement,750,1250,750,300,0,0,0,0,0,0
+451,Toronto Paramedic Services,Backup Communications Centre Upgrades,16,Don Valley East,Growth Related,2200,20450,6300,0,0,0,0,0,0,0
+452,Toronto Paramedic Services,Bus,CW,City Wide,Growth Related,0,0,0,0,5000,0,0,0,0,0
+453,Toronto Paramedic Services,Capital Asset Management Planning,CW,City Wide,Service Improvement and Enhancement,2081,2081,2081,2081,2081,2081,2081,2081,2081,2081
+454,Toronto Paramedic Services,Defibrillator Replacement Purchases,CW,City Wide,Health and Safety,2000,0,0,0,5500,1000,0,0,0,0
+455,Toronto Paramedic Services,Emergency Response Driver Training Facility,CW,City Wide,Growth Related,500,500,500,450,0,0,0,0,0,0
+456,Toronto Paramedic Services,Equipment & Garage,10,Spadina-Fort York,Growth Related,1900,1600,4000,3000,1000,0,0,0,0,0
+457,Toronto Paramedic Services,Future Strategic Staging Locations (F-SSL),CW,City Wide,Service Improvement and Enhancement,250,250,200,0,0,0,0,0,0,0
+458,Toronto Paramedic Services,MF#5 (FACILITY) - 18 Dyas Road,16,Don Valley East,Growth Related,0,1000,6800,200,0,0,0,0,0,0
+459,Toronto Paramedic Services,Medical Equipment Replacement Program,CW,City Wide,State of Good Repair,500,500,500,500,500,500,500,500,500,500
+460,Toronto Paramedic Services,Mobile Data Communications,CW,City Wide,State of Good Repair,300,300,300,300,300,300,300,300,300,300
+461,Toronto Paramedic Services,Multi-Function Station #2,21,Scarborough Centre,Growth Related,24345,49000,18500,25700,4800,0,0,0,0,0
+462,Toronto Paramedic Services,Multi-Function Station #3,11,University-Rosedale,Growth Related,1200,27900,23000,10600,17800,20000,0,0,0,0
+463,Toronto Paramedic Services,Multi-Function Station #4,3,Etobicoke-Lakeshore,Growth Related,0,0,0,0,500,0,0,0,0,0
+464,Toronto Paramedic Services,Power Stretchers,CW,City Wide,Health and Safety,4000,3000,3000,3000,3000,3000,3000,3000,3000,3000
+465,Toronto Paramedic Services,Radio Infrastructure for Portable Coverage,CW,City Wide,State of Good Repair,1051,1250,450,2450,2450,450,450,450,450,450
+466,Toronto Paramedic Services,Rivalda Stores,7,Humber River-Black Creek,Growth Related,0,1200,500,200,4000,0,0,0,0,0
+467,Toronto Police Service,AED,CW,City Wide,Service Improvement and Enhancement,4,4,9,29,4,179,9,29,13,0
+468,Toronto Police Service,AFIS replacement,CW,City Wide,State of Good Repair,0,0,0,1285,2304,0,0,0,0,4286
+469,Toronto Police Service,ALPR Technology for Parking Enforcement,CW,City Wide,Service Improvement and Enhancement,4000,0,0,0,0,0,0,0,0,0
+470,Toronto Police Service,AV Equipment for Command Vehicle,CW,City Wide,State of Good Repair,110,110,75,0,0,110,110,75,0,0
+471,Toronto Police Service,AVLS Replacement Lifecycle,CW,City Wide,State of Good Repair,0,0,2845,0,0,0,0,2960,0,0
+472,Toronto Police Service,Body worn Camera Lifecycle,CW,City Wide,State of Good Repair,2284,2294,3313,2916,2929,2940,2616,2616,2616,2616
+473,Toronto Police Service,CCTV,CW,City Wide,Service Improvement and Enhancement,0,2675,0,0,0,0,0,2830,0,0
+474,Toronto Police Service,CED Replacement,CW,City Wide,State of Good Repair,914,918,1162,1166,1172,1177,1046,1046,1046,1046
+475,Toronto Police Service,Communication Center 9th Floor Renovation,CW,City Wide,State of Good Repair,800,6856,5909,0,0,0,0,0,0,0
+476,Toronto Police Service,Connected Officer Lifecycle Replacement,CW,City Wide,State of Good Repair,2781,2836,3071,3460,3074,3321,3734,3324,3583,4012
+477,Toronto Police Service,"DVAMS I, II Lifecycle Replacement",CW,City Wide,State of Good Repair,570,426,517,643,910,700,557,248,415,426
+478,Toronto Police Service,Digital Photography Lifecycle Replacement,CW,City Wide,State of Good Repair,361,0,0,0,1092,550,0,0,0,0
+479,Toronto Police Service,Digital Program (Platform & Transformation),CW,City Wide,Service Improvement and Enhancement,2800,2900,1500,0,0,0,0,0,0,0
+480,Toronto Police Service,Electronic Surveillance System Lifecycle Replaceme,CW,City Wide,State of Good Repair,400,197,0,0,0,400,197,0,0,0
+481,Toronto Police Service,FIS building HVAC lifecycle,CW,City Wide,State of Good Repair,723,3252,2760,0,0,0,0,0,0,0
+482,Toronto Police Service,Facial Recognition System Replacement,CW,City Wide,State of Good Repair,0,0,0,0,800,0,0,0,0,0
+483,Toronto Police Service,Furniture Lifecycle Replacement- Reserve,CW,City Wide,State of Good Repair,6700,1350,1950,2100,1500,2150,2200,1850,2150,2200
+484,Toronto Police Service,Gun Range Remediation Upgrades,CW,City Wide,State of Good Repair,1500,1000,1000,0,2000,1000,1000,0,2000,2200
+485,Toronto Police Service,Headquarter modernization,CW,City Wide,State of Good Repair,5246,5273,5299,0,0,0,0,0,0,0
+486,Toronto Police Service,Hydrogen Fuel Cells,CW,City Wide,State of Good Repair,0,1000,0,0,2300,2000,1200,0,0,0
+487,Toronto Police Service,Information Technology Storage Growth,CW,City Wide,Service Improvement and Enhancement,750,750,750,750,750,750,750,750,750,750
+488,Toronto Police Service,Infrastructure Lifecycle,CW,City Wide,State of Good Repair,17150,8200,14500,20600,26400,15000,7700,13100,19100,26400
+489,Toronto Police Service,Livescan replacement,CW,City Wide,State of Good Repair,0,0,0,771,0,0,0,0,0,921
+490,Toronto Police Service,Locker Replacement,CW,City Wide,State of Good Repair,540,540,540,540,540,540,540,540,540,540
+491,Toronto Police Service,Long Term Facility Plan,CW,City Wide,Service Improvement and Enhancement,26604,49231,52904,50950,78054,109674,79196,0,0,0
+492,Toronto Police Service,Marine Vessel Electronics,CW,City Wide,State of Good Repair,0,960,0,0,0,0,0,1120,0,0
+493,Toronto Police Service,Mobile workstation,CW,City Wide,State of Good Repair,50,146,180,182,8710,6700,58,118,202,9170
+494,Toronto Police Service,Mounted Unit Remediation,CW,City Wide,State of Good Repair,318,2755,4398,0,0,0,0,0,0,0
+495,Toronto Police Service,NG911 Equipment Replacement,CW,City Wide,State of Good Repair,2962,2960,0,0,0,3585,3582,0,0,0
+496,Toronto Police Service,New Records Management System (RMS),CW,City Wide,Service Improvement and Enhancement,5900,12098,0,0,0,0,0,0,0,0
+497,Toronto Police Service,Next Generation 911 (NG911),CW,City Wide,Legislated,250,1150,1150,0,0,0,0,0,0,0
+498,Toronto Police Service,Police Dog Services Building Remediation,CW,City Wide,State of Good Repair,204,1960,2722,0,0,0,0,0,0,0
+499,Toronto Police Service,Property and Evidence Scanners Lifecycle,CW,City Wide,State of Good Repair,0,45,0,0,0,0,45,0,0,0
+500,Toronto Police Service,Radar unit Repalcemernt,CW,City Wide,State of Good Repair,54,238,101,0,96,38,14,202,94,204
+501,Toronto Police Service,Radio Replacement,CW,City Wide,State of Good Repair,200,11070,9934,9760,9745,7154,33,33,33,215
+502,Toronto Police Service,Real Time Operating Centre,CW,City Wide,Service Improvement and Enhancement,9313,1700,2000,1700,0,0,0,0,0,0
+503,Toronto Police Service,SOGR,CW,City Wide,State of Good Repair,4450,4450,4450,4450,4450,4450,4450,4450,4450,4450
+504,Toronto Police Service,Small Equipment Replacement,CW,City Wide,State of Good Repair,2863,1900,1624,5328,4700,4802,2320,1729,2076,6163
+505,Toronto Police Service,UPS Lifecycle,CW,City Wide,State of Good Repair,900,900,900,900,1200,1100,0,1300,900,900
+506,Toronto Police Service,Vehicle & Equipment lifecycle replacement,CW,City Wide,State of Good Repair,13639,13674,13709,13744,14275,17843,18563,16672,17097,17291
+507,Toronto Police Service,Vehicle Impound Program (VIP) Replacement,CW,City Wide,State of Good Repair,600,0,0,0,0,0,0,0,0,0
+508,Toronto Police Service,Vehicles and Operating Equipment - Net New,CW,City Wide,Service Improvement and Enhancement,3310,3582,3787,3322,0,0,0,0,0,0
+509,Toronto Police Service,Wireless Parking System,CW,City Wide,State of Good Repair,2000,0,0,0,3567,1456,0,0,0,0
+510,Toronto Police Service,"workstation,printers and laptops",CW,City Wide,State of Good Repair,5569,6989,2432,2596,6052,5222,4499,4086,6030,6502
+511,Toronto Public Health,E - Consent Portal,CW,City Wide,Service Improvement and Enhancement,0,333,427,350,488,0,0,0,0,0
+512,Toronto Public Health,EMR Profile Enhancements,CW,City Wide,State of Good Repair,0,428,584,0,0,0,0,0,0,0
+513,Toronto Public Health,Electronic Medical Record,CW,City Wide,Service Improvement and Enhancement,402,699,727,0,0,0,0,0,0,0
+514,Toronto Public Health,Inspection Management - Rabies,CW,City Wide,Service Improvement and Enhancement,-298,0,0,0,0,0,0,0,0,0
+515,Toronto Public Health,Inspection Management Implementation,CW,City Wide,State of Good Repair,2423,603,0,0,0,0,0,0,0,0
+516,Toronto Public Health,Inspection Management Program,CW,City Wide,Service Improvement and Enhancement,0,1836,2351,2375,1689,0,0,0,0,0
+517,Toronto Public Health,Mobile Dental Van,CW,City Wide,Service Improvement and Enhancement,274,0,0,0,0,0,0,0,0,0
+518,Toronto Public Health,Socio-Demographic Data Collection and Reporting,CW,City Wide,Service Improvement and Enhancement,0,626,1342,1607,0,0,0,0,0,0
+519,Toronto Public Health,Universal Morning Meal Program,CW,City Wide,Service Improvement and Enhancement,3692,0,0,0,0,0,0,0,0,0
+520,Toronto Public Health,Workload Management and Scheduling,CW,City Wide,Service Improvement and Enhancement,0,0,0,470,959,983,1008,0,0,0
+521,Toronto Public Library,Centennial Reconstruction & Expansion,6,York Centre,Growth Related,8710,6197,1000,0,0,0,0,0,0,0
+522,Toronto Public Library,Christie Site,3,Etobicoke-Lakeshore,Growth Related,0,0,0,0,0,0,0,0,0,67
+523,Toronto Public Library,Dawes Road Library Reconstruction & Expansion,19,Beaches-East York,Growth Related,8200,8500,13446,6471,0,0,0,0,0,0
+524,Toronto Public Library,Digital Experiences,CW,City Wide,State of Good Repair,1327,1336,1445,1454,1463,1472,1181,1191,1200,1210
+525,Toronto Public Library,Etobicoke Civic Centre New Construction,3,Etobicoke-Lakeshore,Growth Related,5905,12370,6425,0,0,0,0,0,0,0
+526,Toronto Public Library,High Park Renovation and Expansion,4,Parkdale-High Park,Growth Related,0,344,609,209,108,4182,7404,7146,6888,0
+527,Toronto Public Library,MB Renovation Pgm Accessibility Retrofit,CW,City Wide,Legislated,4000,4000,3438,3438,4000,4000,4000,4000,4000,4000
+528,Toronto Public Library,Multi-Branch Renovation,CW,City Wide,State of Good Repair,4389,7630,7500,8991,9000,9000,9000,9000,9000,9000
+529,Toronto Public Library,Northern District Renovation,8,Eglinton-Lawrence,State of Good Repair,1000,1002,1119,12987,13911,14328,12772,3614,0,0
+530,Toronto Public Library,Parkdale Reconstruction & Expansion,4,Parkdale-High Park,Growth Related,0,0,0,208,856,1102,5618,13303,12748,10563
+531,Toronto Public Library,Parliament Street Relocation and Expansion,13,Toronto Centre,Growth Related,0,50,834,803,8946,9132,9407,3232,0,0
+532,Toronto Public Library,Pleasant View Library Renovation & Expansion,17,Don Valley North,Growth Related,4312,4304,3055,0,0,0,0,0,0,0
+533,Toronto Public Library,Richview Building Elements,2,Etobicoke Centre,State of Good Repair,1000,1000,0,0,0,0,0,0,0,0
+534,Toronto Public Library,Service and Digital Modernization,CW,City Wide,Service Improvement and Enhancement,9478,11115,6625,4937,5008,5082,5159,5280,5384,5612
+535,Toronto Public Library,St. Lawrence Relocation & Expansion,13,Toronto Centre,Growth Related,1234,8767,5699,967,0,0,0,0,0,0
+536,Toronto Public Library,TRL Renvoation,11,University-Rosedale,State of Good Repair,10367,2379,3712,6614,6114,5614,5103,5103,5918,1000
+537,Toronto Public Library,Technology Asset Management Program,CW,City Wide,State of Good Repair,10760,8452,6395,6829,7924,7851,5849,5359,6230,6553
+538,Toronto Public Library,Weston Renovation & Expansion,5,York South-Weston,Growth Related,0,0,0,0,0,0,345,712,367,5001
+539,Toronto Public Library,Woodside Square Relocation & Expansion,23,Scarborough-North,Growth Related,100,4584,6216,0,0,0,0,0,0,0
+540,Toronto Public Library,Yorkville Renovation,11,University-Rosedale,State of Good Repair,262,273,3670,4066,4188,4195,0,0,0,0
+541,Toronto Shelter and Support Services,111 &113 Spadina Rd. (Phase II NCFST),11,University-Rosedale,Service Improvement and Enhancement,592,5821,0,0,0,0,0,0,0,0
+542,Toronto Shelter and Support Services,Addition of 1000 New Shelter Beds-2018 to 2020,13,Toronto Centre,Service Improvement and Enhancement,833,31088,0,0,0,0,0,0,0,0
+543,Toronto Shelter and Support Services,Capital Repairs/Repl : City Operated,CW,City Wide,State of Good Repair,8256,9086,12524,2988,9461,2467,3409,8410,10760,1484
+544,Toronto Shelter and Support Services,Covid-19 Resilience Response Infrastructure,CW,City Wide,Health and Safety,1672,2149,0,0,0,0,0,0,0,0
+545,Toronto Shelter and Support Services,GEORGE STREET REVITALIZATION (GSR),13,Toronto Centre,Service Improvement and Enhancement,12616,155028,243149,140150,330,4500,0,0,0,0
+546,Toronto Shelter and Support Services,GEORGE STREET REVITALIZATION (GSR),CW,City Wide,Service Improvement and Enhancement,8988,0,0,0,0,0,0,0,0,0
+547,Toronto Shelter and Support Services,IT tool - Incidents of anti-Black racism,CW,City Wide,Service Improvement and Enhancement,0,375,0,0,0,0,0,0,0,0
+548,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,18,Willowdale,Service Improvement and Enhancement,3227,21010,12728,0,0,0,0,0,0,0
+549,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,2,Etobicoke Centre,Service Improvement and Enhancement,2156,15051,1700,0,0,0,0,0,0,0
+550,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,20,Scarborough Southwest,Service Improvement and Enhancement,8739,8482,0,0,0,0,0,0,0,0
+551,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,3,Etobicoke-Lakeshore,Service Improvement and Enhancement,2501,13775,8174,0,0,0,0,0,0,0
+552,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,5,York South-Weston,Service Improvement and Enhancement,6053,4507,1834,0,0,0,0,0,0,0
+553,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,6,York Centre,Service Improvement and Enhancement,4913,29300,16778,30,0,0,0,0,0,0
+554,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,8,Eglinton-Lawrence,Service Improvement and Enhancement,3370,19029,9099,45,0,0,0,0,0,0
+555,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,9,Davenport,Service Improvement and Enhancement,10979,21925,1711,0,0,0,0,0,0,0
+556,Toronto Shelter and Support Services,New Shelter Capital Project HSCIS,CW,City Wide,Service Improvement and Enhancement,3021,53721,36746,42902,11177,3126,598,123,0,0
+557,Toronto Shelter and Support Services,Winter/Extreme Weather Planning,CW,City Wide,Service Improvement and Enhancement,0,11022,3684,0,0,0,0,0,0,0
+558,Toronto Transit Commission,ATC Resignalling,CW,City Wide,State of Good Repair,28209,68758,49163,65248,60639,74962,82045,83049,85814,97773
+559,Toronto Transit Commission,Automotive Non-Revenue Vehicles,CW,City Wide,State of Good Repair,14631,21411,21357,18060,15460,10782,3056,147,118,7999
+560,Toronto Transit Commission,Bridges and Tunnels - Various,CW,City Wide,State of Good Repair,41762,49431,66749,65342,63328,51981,51275,41276,41479,41864
+561,Toronto Transit Commission,Bus Overhaul Program,CW,City Wide,State of Good Repair,74570,72716,81318,78857,83757,82631,86032,84526,89528,85214
+562,Toronto Transit Commission,Communications - Various,CW,City Wide,State of Good Repair,26266,29591,27605,25230,25666,20473,20421,20613,15716,25328
+563,Toronto Transit Commission,Corporate Initiatives - CLA,CW,City Wide,State of Good Repair,8036,9183,4780,4844,4844,5344,5344,5844,5844,5000
+564,Toronto Transit Commission,Easier Access Phase II & III,CW,City Wide,Legislated,130532,118626,33922,8602,1905,0,0,0,0,0
+565,Toronto Transit Commission,Environmental Programs,CW,City Wide,Legislated,12598,15627,17513,14661,9831,8323,9455,6646,6339,9163
+566,Toronto Transit Commission,Equipment - Various,CW,City Wide,Service Improvement and Enhancement,122266,333112,198555,133013,100041,91932,49012,34890,27238,37368
+567,Toronto Transit Commission,Fare Handling Equipment,CW,City Wide,State of Good Repair,225,4500,500,362,1312,1312,1562,1562,1562,563
+568,Toronto Transit Commission,Fare System,CW,City Wide,Growth Related,2582,2260,0,0,0,0,0,0,0,0
+569,Toronto Transit Commission,Finishes - Various,CW,City Wide,State of Good Repair,22810,25354,30062,23453,13173,7526,10694,17843,16445,14422
+570,Toronto Transit Commission,Fire Ventilation Upgrade,CW,City Wide,State of Good Repair,21460,48622,65440,68771,69884,31699,38459,43530,20076,12750
+571,Toronto Transit Commission,Furniture & Office Equipment,CW,City Wide,State of Good Repair,120,40,207,30,45,30,20,20,10,0
+572,Toronto Transit Commission,Information Technology System-Infrastructure,CW,City Wide,State of Good Repair,76848,91315,51983,39930,20552,18386,16925,17631,15516,25194
+573,Toronto Transit Commission,Leslie Barns Streetcar Maint. & Storage Facility,14,Toronto-Danforth,State of Good Repair,1101,2346,2883,0,0,0,0,0,0,0
+574,Toronto Transit Commission,Line 1 Capacity Enhancement,CW,City Wide,Service Improvement and Enhancement,33788,76118,127375,218569,205073,117574,89981,100263,27031,26830
+575,Toronto Transit Commission,Line 2 Capacity Enhancement,CW,City Wide,Service Improvement and Enhancement,16498,44316,80318,125968,130579,166288,154775,180852,98970,39421
+576,Toronto Transit Commission,McNicoll Bus Garage Facility,22,Scarborough-Agincourt,Growth Related,650,2200,750,437,0,0,0,0,0,0
+577,Toronto Transit Commission,On-Grade Paving Rehabilitation,CW,City Wide,State of Good Repair,6980,8225,10729,15444,15618,15870,14944,14970,15473,8115
+578,Toronto Transit Commission,Other Bldgs & Structures Projects,CW,City Wide,State of Good Repair,102072,204459,193754,217174,214120,186352,126692,101347,44765,30492
+579,Toronto Transit Commission,Other Maintenance Equipment,CW,City Wide,State of Good Repair,1513,1863,1750,1118,1133,1152,1165,964,953,942
+580,Toronto Transit Commission,Other Service Planning,CW,City Wide,Service Improvement and Enhancement,13320,23633,23549,20315,14018,15081,11877,3583,3051,3000
+581,Toronto Transit Commission,Power Dist./Electric Systems - Various,CW,City Wide,State of Good Repair,11746,11557,16975,25614,24292,24491,18860,18674,18880,9870
+582,Toronto Transit Commission,Purchase of Rail Non-Revenue Vehicle,CW,City Wide,State of Good Repair,2463,10125,12182,10920,11653,9253,6061,84,0,0
+583,Toronto Transit Commission,Purchase of Streetcars,CW,City Wide,Growth Related,8022,6740,0,0,0,0,0,0,0,0
+584,Toronto Transit Commission,Purchase of Subway Cars,CW,City Wide,State of Good Repair,143551,61609,235112,193383,296493,319949,397929,284919,387048,106180
+585,Toronto Transit Commission,Purchase of Wheel-Trans Vehicles,CW,City Wide,State of Good Repair,9886,6941,19605,4002,2783,0,0,0,0,0
+586,Toronto Transit Commission,Purchases of Buses,CW,City Wide,State of Good Repair,163432,295268,243502,180449,7965,617,266,264,684,702
+587,Toronto Transit Commission,Rail Non-Revenue Vehicle Overhaul,CW,City Wide,State of Good Repair,3570,7004,7049,5070,3122,1246,1280,1578,1614,1429
+588,Toronto Transit Commission,SHEPPARD SUBWAY - YONGE TO DON MILLS,CW,City Wide,Growth Related,185,299,0,0,0,0,0,0,0,0
+589,Toronto Transit Commission,Safety Program,CW,City Wide,Health and Safety,235,1000,1000,1000,1000,1000,1000,1000,1000,765
+590,Toronto Transit Commission,Signal Systems - Various,CW,City Wide,State of Good Repair,30647,74618,61097,35027,15012,19099,19609,17601,12064,12877
+591,Toronto Transit Commission,Streetcar Overhaul Program,CW,City Wide,State of Good Repair,59887,52113,41518,48312,27558,0,0,0,0,0
+592,Toronto Transit Commission,Subway Car Overhaul Program,CW,City Wide,State of Good Repair,55478,64730,71441,79283,76743,76802,58308,41693,42328,41555
+593,Toronto Transit Commission,Subway Track,CW,City Wide,State of Good Repair,45687,46562,35691,35871,36660,30139,30568,30767,31205,30586
+594,Toronto Transit Commission,Surface Track,CW,City Wide,State of Good Repair,61599,88521,126230,79098,66540,66335,50576,52084,53636,49696
+595,Toronto Transit Commission,Tools and Shop Equipment,CW,City Wide,State of Good Repair,7470,11915,12892,10639,8099,8513,7306,8125,11690,9171
+596,Toronto Transit Commission,Toronto Rocket Yard & Storage Track Accommodation,CW,City Wide,State of Good Repair,7634,29100,28708,24475,8881,3113,4214,0,0,0
+597,Toronto Transit Commission,Traction Power - Various,CW,City Wide,State of Good Repair,34454,38837,33896,34557,35939,36424,34643,27177,22969,34056
+598,Toronto Transit Commission,Transit Shelters & Loops,CW,City Wide,State of Good Repair,524,585,597,609,621,634,646,659,672,650
+599,Toronto Transit Commission,Wayfinding Strategy,CW,City Wide,Service Improvement and Enhancement,2897,512,512,0,0,0,0,0,0,0
+600,Toronto Transit Commission,Yards and Roads - Various,CW,City Wide,Legislated,175,900,255,0,0,0,0,0,0,0
+601,Toronto Transit Commission,Yonge Bloor Capacity Improvements,11,University-Rosedale,Service Improvement and Enhancement,111573,87771,105535,142419,165708,206974,160994,114947,131871,87792
+602,Toronto Zoo,Building & Services Refurbishment,25,Scarborough-Rouge Park,State of Good Repair,4586,6260,4478,4068,7453,2988,16419,18565,5077,6593
+603,Toronto Zoo,Carbon Budget- Site-Wide Generator Replacement,25,Scarborough-Rouge Park,State of Good Repair,100,5000,5000,0,0,0,0,0,0,0
+604,Toronto Zoo,Carbon Budget-Equipment Replacement,25,Scarborough-Rouge Park,State of Good Repair,1100,25000,25000,10000,3500,0,0,0,0,0
+605,Toronto Zoo,Carbon Budget-Zero Emission Zoomobile Transition,25,Scarborough-Rouge Park,State of Good Repair,0,2000,2000,2000,0,0,0,0,0,0
+606,Toronto Zoo,Exhibit Refurbishment,25,Scarborough-Rouge Park,State of Good Repair,7661,4017,2864,1811,1964,1422,2457,2375,2018,1437
+607,Toronto Zoo,Grounds and Visitor Improvements,25,Scarborough-Rouge Park,State of Good Repair,3960,3278,2145,1885,1981,1469,5426,4089,1388,1474
+608,Toronto Zoo,Information Systems,25,Scarborough-Rouge Park,State of Good Repair,1350,1100,1100,1100,1100,1100,1100,1100,1100,1100
+609,Toronto Zoo,Savanna Indoor Winter Holding & Viewing,25,Scarborough-Rouge Park,Service Improvement and Enhancement,1337,17005,23274,13893,0,0,0,0,0,0
+610,Toronto Zoo,Toronto Zoo Master Plan,25,Scarborough-Rouge Park,Growth Related,0,0,0,0,1116,0,0,0,0,0
+611,Toronto Zoo,Welcome Area Redesign,25,Scarborough-Rouge Park,State of Good Repair,29612,782,0,0,0,0,0,0,0,0
+612,Transit Expansion,Divisional Supports for Transit Projects,CW,City Wide,Growth Related,0,5814,5220,4171,3435,0,0,0,0,0
+613,Transit Expansion,Preliminary SmartTrack Estimates (CCI111),CW,City Wide,Growth Related,86539,120975,140250,123779,113947,48834,0,0,0,0
+614,Transit Expansion,Transit Expansion Initiatives (CCI100),CW,City Wide,Growth Related,3702,578,0,0,0,0,0,0,0,0
+615,Transit Expansion,Waterfront Transit Network,CW,City Wide,Growth Related,650,29345,0,0,0,0,0,0,0,0
+616,Transit Studies,Transit Projects,CW,City Wide,Growth Related,110,4549,12000,9077,4300,0,0,0,0,0
+617,Transportation Services,ATF Lawrence Heights,8,Eglinton-Lawrence,Service Improvement and Enhancement,0,227,0,0,0,0,0,0,0,0
+618,Transportation Services,ATF Mount Dennis,11,University-Rosedale,Service Improvement and Enhancement,0,50,0,0,0,0,0,0,0,0
+619,Transportation Services,Agincourt Improvement,CW,City Wide,Growth Related,0,2120,1404,1814,1813,0,231,0,0,0
+620,Transportation Services,Antler Lappin,9,Davenport,Service Improvement and Enhancement,0,955,1495,0,0,0,0,0,0,0
+621,Transportation Services,Beecroft Exterion,18,Willowdale,Growth Related,500,17020,840,840,25,25,0,0,0,0
+622,Transportation Services,Broadview Extension Phase 1,14,Toronto-Danforth,Growth Related,5000,27539,57004,30000,0,0,0,0,0,0
+623,Transportation Services,City Bridge Rehabilitation,CW,City Wide,State of Good Repair,80000,103000,100001,100000,51292,39581,40175,40778,41389,42010
+624,Transportation Services,Congestion Mgmt - MoveTO,CW,City Wide,Service Improvement and Enhancement,10000,26045,14581,2643,2691,0,0,0,0,0
+625,Transportation Services,Critical Interim Road Rehabilitation Pool,CW,City Wide,State of Good Repair,11160,11160,11200,0,0,0,0,0,0,0
+626,Transportation Services,Cycling Infrastructure,CW,City Wide,Service Improvement and Enhancement,35000,23665,10000,10000,10000,6900,6900,10000,10000,10000
+627,Transportation Services,Ditch Rehabilitation and Culvert Reconstruction,CW,City Wide,State of Good Repair,2300,2300,600,0,0,0,0,0,0,0
+628,Transportation Services,Don Mills Crossing Bridge,16,Don Valley East,Growth Related,0,0,4500,0,0,0,0,0,0,0
+629,Transportation Services,Don Valley Parkway Rehabilitation,CW,City Wide,State of Good Repair,4000,13546,8000,8000,8000,8000,8494,0,0,0
+630,Transportation Services,Dufferin Street Bridge Rehabilitation,CW,City Wide,State of Good Repair,1000,2373,221,1150,192,87,156,5,14,0
+631,Transportation Services,"Dundas, Dupont and Annette Intersection Improvemen",4,Parkdale-High Park,Growth Related,0,1647,0,0,549,549,549,549,0,0
+632,Transportation Services,Dunn and Dowling Bridges,4,Parkdale-High Park,State of Good Repair,500,1039,223,870,698,486,1014,0,0,0
+633,Transportation Services,Eglinton Connects LRT,CW,City Wide,Service Improvement and Enhancement,1,10500,0,0,0,0,0,0,0,0
+634,Transportation Services,Emery Village Improvements,CW,City Wide,Growth Related,200,5856,0,0,0,0,0,0,0,0
+635,Transportation Services,Engineering Studies,CW,City Wide,Service Improvement and Enhancement,6000,12000,13798,12000,1500,0,0,0,0,0
+636,Transportation Services,F. G. Gardiner Rehabilitation Program,CW,City Wide,State of Good Repair,80000,440561,394468,200000,200003,212463,0,0,0,0
+637,Transportation Services,F.G. Gardiner - Critical Repairs,CW,City Wide,State of Good Repair,4000,13250,0,0,0,0,0,0,0,0
+638,Transportation Services,Facility Improvements,CW,City Wide,State of Good Repair,4000,4525,7875,11300,0,0,0,0,0,0
+639,Transportation Services,GO Transit Expansion City Share,CW,City Wide,Growth Related,0,30400,0,0,0,0,0,0,0,0
+640,Transportation Services,Glen Road Pedestrian Bridge,11,University-Rosedale,Health and Safety,680,2914,0,0,0,0,0,0,0,0
+641,Transportation Services,Green Streets Improvement,CW,City Wide,Service Improvement and Enhancement,2000,4500,4500,4000,0,0,0,0,0,0
+642,Transportation Services,Guide Rail Program,CW,City Wide,Health and Safety,1573,1574,0,0,0,0,0,0,0,0
+643,Transportation Services,Housing Now Site,16,Don Valley East,Service Improvement and Enhancement,0,0,1958,0,0,0,0,0,0,0
+644,Transportation Services,John Street Revitalization Project,10,Spadina-Fort York,Growth Related,0,2435,17189,17265,8277,8277,9457,6000,0,0
+645,Transportation Services,King Street Transit Priority Corridor,CW,City Wide,Service Improvement and Enhancement,1500,1250,645,0,0,0,0,0,0,0
+646,Transportation Services,LARP P1 (Lawrence-Allen Revitalization Project),8,Eglinton-Lawrence,Growth Related,1000,4700,4800,0,0,0,0,0,0,0
+647,Transportation Services,LARP P2 (Lawrence-Allen Revitalization Project),8,Eglinton-Lawrence,Growth Related,850,650,900,600,450,0,0,0,0,0
+648,Transportation Services,LARP P3 (Lawrence-Allen Revitalization Project),8,Eglinton-Lawrence,Growth Related,0,0,400,1500,2000,2000,3100,0,0,0
+649,Transportation Services,Laneways,CW,City Wide,State of Good Repair,2498,2027,2062,2103,1445,1474,1503,1533,1564,1595
+650,Transportation Services,Legion Road Extension & Grade Separation,3,Etobicoke-Lakeshore,Growth Related,501,5259,3500,2500,0,100,0,0,0,0
+651,Transportation Services,Liberty Village New Street Project,10,Spadina-Fort York,Growth Related,0,14951,36101,24351,0,0,0,0,0,0
+652,Transportation Services,Local Road Rehabilitation,CW,City Wide,State of Good Repair,70000,90000,61441,62730,64045,65386,69573,71034,57455,58904
+653,Transportation Services,Lower Yonge,10,Spadina-Fort York,Growth Related,0,1000,1000,1000,0,0,0,0,0,0
+654,Transportation Services,Major Pooled Contingency,CW,City Wide,State of Good Repair,5500,5500,5500,5500,8555,9500,5500,5500,5500,5500
+655,Transportation Services,Major Road Rehabilitation,CW,City Wide,State of Good Repair,40000,77029,75202,62730,64045,65386,69573,71034,57455,58904
+656,Transportation Services,Mapping and GIS Repository,CW,City Wide,Service Improvement and Enhancement,200,262,0,0,0,0,0,0,0,0
+657,Transportation Services,Metrolinx Additional Infrastructure,CW,City Wide,Growth Related,2038,5593,0,0,0,0,0,0,0,0
+658,Transportation Services,Morningside Extension,CW,City Wide,Growth Related,0,1250,0,0,0,0,0,0,0,0
+659,Transportation Services,Neighbourhood Improvements,10,Spadina-Fort York,Service Improvement and Enhancement,0,1079,0,0,0,0,0,0,0,0
+660,Transportation Services,Neighbourhood Improvements,12,Toronto-St. Pauls,Service Improvement and Enhancement,0,634,0,0,0,0,0,0,0,0
+661,Transportation Services,Neighbourhood Improvements,13,Toronto Centre,Service Improvement and Enhancement,0,3631,200,0,0,0,0,0,0,0
+662,Transportation Services,Neighbourhood Improvements,17,Don Valley North,Service Improvement and Enhancement,0,30,0,0,0,0,0,0,0,0
+663,Transportation Services,Neighbourhood Improvements,25,Scarborough-Rouge Park,Service Improvement and Enhancement,0,24,0,0,0,0,0,0,0,0
+664,Transportation Services,Neighbourhood Improvements,CW,City Wide,Service Improvement and Enhancement,2500,5520,5300,0,0,0,0,0,0,0
+665,Transportation Services,North York Service Road Extension,18,Willowdale,Growth Related,250,7031,5051,20,0,0,0,0,0,0
+666,Transportation Services,Overlea Blvd and Don Mills Rd Improvement,15,Don Valley West,Growth Related,10000,28000,33000,7000,16000,0,0,0,0,0
+667,Transportation Services,Pedestrain Lighting,CW,City Wide,Health and Safety,0,1061,0,0,0,0,0,0,0,0
+668,Transportation Services,Port Union Road,25,Scarborough-Rouge Park,Growth Related,2000,8179,0,0,0,0,0,0,0,0
+669,Transportation Services,RSP Accessible Pedestrian Signals,CW,City Wide,Health and Safety,2000,1752,2900,2700,1274,1274,1274,1274,1274,1274
+670,Transportation Services,RSP Missing Link Sidewalk,CW,City Wide,Health and Safety,4000,4000,4000,4920,1600,1600,1600,1600,1600,1600
+671,Transportation Services,RSP New Traffic Control Signals / Devices,CW,City Wide,Health and Safety,6500,9438,7000,7000,4000,0,0,0,0,0
+672,Transportation Services,RSP Traffic Calming,CW,City Wide,Health and Safety,2999,4951,4622,2100,328,328,328,328,328,328
+673,Transportation Services,RSP Traffic Signals Major Modifications,CW,City Wide,Health and Safety,420,1000,560,560,384,228,228,228,228,228
+674,Transportation Services,Rapid TO,CW,City Wide,Service Improvement and Enhancement,2000,8363,5950,8650,4961,4000,4000,0,0,0
+675,Transportation Services,Rean to Kenaston New Road,18,Willowdale,Growth Related,1029,1504,0,0,0,0,0,0,0,0
+676,Transportation Services,Regent Park Revitalization,CW,City Wide,Growth Related,756,2575,176,387,807,484,152,227,679,0
+677,Transportation Services,Retaining Walls Rehabilitation,CW,City Wide,State of Good Repair,2000,2999,1999,1999,2000,0,0,0,0,0
+678,Transportation Services,Road Safety Plan (LGSI and SCSPEA),CW,City Wide,Health and Safety,15000,23588,15000,15000,1597,1629,1661,1695,1728,1763
+679,Transportation Services,Rockcliffe Flood Mitigation,CW,City Wide,Service Improvement and Enhancement,16281,46392,32386,11847,44729,11156,8167,2413,6850,1543
+680,Transportation Services,Rouge Park bridge Improvements,25,Scarborough-Rouge Park,Growth Related,0,2550,2551,3250,8249,5000,0,0,0,0
+681,Transportation Services,Scarlett/St Clair/Dundas,CW,City Wide,Growth Related,1500,17499,16000,26000,18018,9500,0,0,0,0
+682,Transportation Services,Sheppard Bridge over Highway 404 Public Realm Imp,17,Don Valley North,Service Improvement and Enhancement,0,422,0,0,0,0,0,0,0,0
+683,Transportation Services,Sidewalks,CW,City Wide,State of Good Repair,17334,18051,16351,16678,17012,17352,17700,18053,0,0
+684,Transportation Services,Signs and Markings Asset Management,13,Toronto Centre,State of Good Repair,1,0,0,0,0,0,0,0,0,0
+685,Transportation Services,Signs and Markings Asset Management,18,Willowdale,State of Good Repair,5,0,0,0,0,0,0,0,0,0
+686,Transportation Services,Signs and Markings Asset Management,CW,City Wide,State of Good Repair,3500,4713,4809,4908,5004,5104,5206,5310,0,0
+687,Transportation Services,Six Points Interchange Redevelopment,3,Etobicoke-Lakeshore,Growth Related,0,2784,0,0,0,0,0,0,0,0
+688,Transportation Services,St Clair TMP:Keele to Old Weston,CW,City Wide,Growth Related,20000,98000,89743,45000,45000,44387,65000,53224,0,0
+689,Transportation Services,Steeles Widenings (Tapscott Road - Beare Road),CW,City Wide,Growth Related,500,12576,29676,17015,0,0,0,0,0,0
+690,Transportation Services,System Enhancements for Road Repair & Permits,CW,City Wide,Service Improvement and Enhancement,3000,2900,6500,1600,0,0,0,0,0,0
+691,Transportation Services,TO360 Wayfinding,CW,City Wide,Service Improvement and Enhancement,1643,413,436,482,226,0,0,0,0,0
+692,Transportation Services,Thunder Woman Healing Lodge,CW,City Wide,Service Improvement and Enhancement,0,230,0,0,0,0,0,0,0,0
+693,Transportation Services,Toronto Hydro Streeet Lighting,CW,City Wide,State of Good Repair,60000,74000,74000,69000,55000,55000,50000,50000,45000,45000
+694,Transportation Services,Traffic Plant Requirements/Signal Asset Management,CW,City Wide,State of Good Repair,6925,6925,6925,6925,6925,0,0,0,0,0
+695,Transportation Services,Transform Yonge,CW,City Wide,Growth Related,500,4228,2928,10799,1150,1150,25,0,0,0
+696,Transportation Services,West Toronto Rail Path Extension,CW,City Wide,Service Improvement and Enhancement,20000,80805,33484,0,0,0,0,0,0,0
+697,Transportation Services,Work for TTC & Others,CW,City Wide,Growth Related,10000,10000,10000,10000,10000,10000,0,0,0,0
+698,Transportation Services,Yonge St Heath St intersection Improvement,CW,City Wide,Health and Safety,0,11310,0,0,0,0,0,0,0,0
+699,Transportation Services,Yonge TOmorrow,CW,City Wide,Growth Related,250,1340,6293,6292,594,76,0,0,0,0
+700,Waterfront Revitalization Initiative,Billy Bishop Airport,10,Spadina-Fort York,Growth Related,550,250,0,0,0,0,0,0,0,0
+701,Waterfront Revitalization Initiative,Broadview Eastern Flood Protection,14,Toronto-Danforth,Growth Related,32756,77700,33000,25000,0,0,0,0,0,0
+702,Waterfront Revitalization Initiative,East Harbour Development,14,Toronto-Danforth,Growth Related,0,6000,0,0,0,0,0,0,0,0
+703,Waterfront Revitalization Initiative,Next Phase of Waterfront Revitiliation,14,Toronto-Danforth,Growth Related,5600,12100,49000,60100,63900,65000,0,0,0,0
+704,Waterfront Revitalization Initiative,Next Phase of Waterfront Revitiliation,CW,City Wide,Growth Related,3000,7500,0,0,0,0,0,0,0,0
+705,Waterfront Revitalization Initiative,Port Lands Flood Protection,14,Toronto-Danforth,Growth Related,25766,2900,0,0,0,0,0,0,0,0
+706,Waterfront Revitalization Initiative,Quayside,10,Spadina-Fort York,Growth Related,28370,21900,31200,21200,5900,3800,0,0,0,0
+707,Waterfront Revitalization Initiative,Toronto Waterfront Revitalization Initiative,10,Spadina-Fort York,Growth Related,5905,0,24433,0,0,0,0,0,0,0
+708,Waterfront Revitalization Initiative,Toronto Waterfront Revitalization Initiative,14,Toronto-Danforth,Growth Related,2251,1290,1000,500,0,0,0,11881,11881,0
+709,Waterfront Revitalization Initiative,Toronto Waterfront Revitalization Initiative,CW,City Wide,Growth Related,1344,100,100,100,0,0,0,0,0,0
