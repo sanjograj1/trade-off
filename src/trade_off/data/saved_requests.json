@@ -1,0 +1,9 @@
+[
+ {"text": "Protect the libraries, but cut 15% overall", "reply": {"changes": [
+   {"action": "keep_program", "target": "Toronto Public Library", "value": 0}, {"action": "set_cut", "target": "", "value": 15}], "unclear": ""}},
+ {"text": "Don't touch cycling", "reply": {"changes": [{"action": "keep_project", "target": "626", "value": 0}], "unclear": ""}},
+ {"text": "Growth matters less than repairs", "reply": {"changes": [
+   {"action": "set_weight", "target": "State of Good Repair", "value": 4}, {"action": "set_weight", "target": "Growth Related", "value": 2}], "unclear": ""}},
+ {"text": "Make it fair for Scarborough", "reply": {"changes": [],
+   "unclear": "Do you want to keep every project in the Scarborough wards, or lower the most that any ward can lose?"}}
+]
